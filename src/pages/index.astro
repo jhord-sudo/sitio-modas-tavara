@@ -1,19 +1,96 @@
 ---
-// Página de inicio. Cambia «Nombre de tu negocio» por el nombre real del negocio
-// en el título de la pestaña y en el encabezado principal.
+import { Image } from 'astro:assets';
+import fotoLocal from '../assets/local.jpg';
+import fotozapas from '../assets/zapas.jpg';
+import fotoreloj from '../assets/reloj.jpg';
+import fotoropa from '../assets/ropa.jpg';
+
 ---
 
+
+
 <html lang="es">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>MODAS TAVARA</title>
-	</head>
-	<body>
-		<h1>MODAS TAVARA</h1>
-		<p>Aquí empieza el sitio web del negocio. Lo iremos construyendo semana a semana.</p>
-	</body>
+    <head>
+        <meta charset="utf-8" />
+        <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+        <link rel="icon" href="/favicon.ico" />
+        <meta name="viewport" content="width=device-width" />
+        <meta name="generator" content={Astro.generator} />
+        <title>MODAS TAVARA</title>
+    </head>
+    <body>
+        <header>
+            <h1><a href="/">MODAS TAVARA</a></h1>
+            <nav aria-label="Principal">
+                <ul>
+                    <li><a href="/" aria-current="page">Inicio</a></li>
+                    <li><a href="/productos">Productos</a></li>
+                    <li><a href="/nosotros">Nosotros</a></li>
+                    <li><a href="/contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <section>
+                <h2>Bienvenidos a MODAS TAVARA</h2>
+                <p><em>Tu estilo. Tus reglas.</em></p>
+                <p>Somos tu mejor opción en Nueva Cajamarca. Nos especializamos en la venta de <strong>zapatillas, relojes y ropa casual y deportiva exclusivamente para caballero</strong>.</p>
+                 <Image src={fotoLocal} alt="local de ventas de modas tavara" width={640} />
+                <p>
+                    <strong>¿Buscas un modelo en especial o quieres ver nuestro catálogo?</strong><br />
+                    <a href="https://wa.me/51900000000" target="_blank">💬 Contactar por WhatsApp</a>
+                </p>
+            </section>
+
+            <section>
+                <h2>Lo que ofrecemos</h2>
+                     <article>
+						<h3><strong>Zapatillas:</strong> Urbanas, deportivas y las últimas novedades.</h3>
+						<Image src={fotozapas} alt="seccion de zapatillas" width={640} />
+					 </article>
+					 <article>
+						<h3><strong>Ropa:</strong> Pantalones, casacas, polos y camisas.</h3>
+                           <Image src={fotoropa} alt="seccion de ropa" width={640} />
+					 </article>
+					 <article>
+						<h3><strong>Accesorios:</strong> Relojes de alta resistencia y estilo.</h3>
+						<Image src={fotoreloj} alt="seccion de accesorios" width={640} />
+
+					 </article>
+                    
+                    
+                    
+            </section>
+
+            <section>
+                <h2>Nuestras Marcas</h2>
+                <p>Trabajamos con las mejores marcas del mercado para garantizarte calidad y estilo:</p>
+                <ul>
+                    <li>Nike</li>
+                    <li>Adidas</li>
+                    <li>Puma</li>
+                    <li>Levi's</li>
+                    <li>Gzuck</li>
+                    <li>Pionier</li>
+                    <li>Norton</li>
+                    <li>Lois</li>
+                </ul>
+            </section>
+        </main>
+
+        <footer>
+            <hr />
+            <h2>Encuéntranos</h2>
+            <address>
+                Esquina de JR. Piura con JR. Bolognesi<br />
+                Nueva Cajamarca<br />
+                <br />
+                <strong>Atención al Cliente:</strong><br />
+                📞 <a href="tel:+51900000000">Llamar al 900 000 000</a><br />
+                💬 <a href="https://wa.me/51900000000" target="_blank">Escríbenos por WhatsApp</a>
+            </address>
+            <p><small>&copy; 2026 Modas Tavara. Todos los derechos reservados.</small></p>
+        </footer>
+    </body>
 </html>

@@ -1,0 +1,111 @@
+<html lang="es">
+    <head>
+        <meta charset="utf-8" />
+        <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+        <link rel="icon" href="/favicon.ico" />
+        <meta name="viewport" content="width=device-width" />
+        <meta name="generator" content={Astro.generator} />
+        <title>CONTACTO | MODAS TAVARA</title>
+    </head>
+    <body>
+        <header>
+            <!-- CORRECCIÓN: Se reemplazó el <h1> por un <div> con <strong> -->
+            <div><strong><a href="/">MODAS TAVARA</a></strong></div>
+            <nav aria-label="Principal">
+                <ul>
+                    <li><a href="/">Inicio</a></li>
+                    <li><a href="/productos">Productos</a></li>
+                    <li><a href="/nosotros">Nosotros</a></li>
+                    <li><a href="/contacto" aria-current="page">Contacto</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <!-- Este es ahora el ÚNICO <h1> de toda la página -->
+            <h1>COMUNÍCATE CON NOSOTROS</h1>
+            <p>¿Tienes alguna duda sobre nuestras zapatillas, tallas o disponibilidad de marcas? Estamos aquí para ayudarte. Contáctanos por cualquiera de nuestros canales.</p>
+
+            <hr />
+
+            <section>
+                <h2>Atención Directa y Rápida</h2>
+                <p>Para consultas inmediatas, catálogos o reservas, utiliza nuestros canales directos:</p>
+                <ul>
+                    <li><strong>Teléfono:</strong> <a href="tel:+51900000000">Llamar al 900 000 000</a></li>
+                    <li><strong>WhatsApp:</strong> <a href="https://wa.me/51900000000">Pide por WhatsApp</a></li>
+                </ul>
+                <p><em>Horario de atención: Lunes a Domingo de 8:00 AM a 10:00 PM.</em></p>
+            </section>
+
+            <hr />
+
+            <section>
+                <h2>Visítanos en Tienda</h2>
+                <p>Te esperamos para que te pruebes los mejores modelos en persona:</p>
+                <address>
+                    <strong>MODAS TAVARA</strong><br />
+                    Esquina de JR. Piura con JR. Bolognesi<br />
+                    Nueva Cajamarca, San Martín<br />
+                    Perú
+                </address>
+                <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d248.02428140337915!2d-77.3093289686788!3d-5.941073011815168!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1ses!2spe!4v1795073495671!5m2!1ses!2spe"
+                        title="Mapa de como llegar a modas Tavara"
+                        width="600" 
+                        height="450" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="strict-origin-when-cross-origin">
+                    </iframe>
+            </section>
+
+            <hr />
+
+            <section>
+                <h2>Envíanos un Mensaje</h2>
+                <p>Si prefieres, déjanos tus datos y te responderemos lo más pronto posible:</p>
+                
+                <!-- Formulario de contacto en HTML puro -->
+                <form action="#" method="POST">
+                    <p>
+                        <label for="nombre">Nombre completo:</label><br />
+                        <input type="text" id="nombre" name="nombre" placeholder="Ej. Juan Pérez" required />
+                    </p>
+                    
+                    <p>
+                        <label for="telefono">Número de celular:</label><br />
+                        <input type="tel" id="telefono" name="telefono" placeholder="Tu número" required />
+                    </p>
+                    
+                    <p>
+                        <label for="interes">¿En qué estás interesado?</label><br />
+                        <select id="interes" name="interes">
+                            <option value="zapatillas">Zapatillas (Urbanas, Running, Fútbol)</option>
+                            <option value="ropa">Ropa (Jeans, Polos, Casacas)</option>
+                            <option value="relojes">Relojes (G-Shock, Casio)</option>
+                            <option value="lentes">Lentes (Ray-Ban, Oakley)</option>
+                            <option value="otro">Otras consultas</option>
+                        </select>
+                    </p>
+                    
+                    <p>
+                        <label for="mensaje">Mensaje:</label><br />
+                        <textarea id="mensaje" name="mensaje" rows="4" cols="50" placeholder="Escribe tu consulta aquí..." required></textarea>
+                    </p>
+                    
+                    <p>
+                        <button type="submit">Enviar Mensaje</button>
+                        <button type="reset">Limpiar Formulario</button>
+                    </p>
+                </form>
+            </section>
+        </main>
+
+        <footer>
+            <hr />
+            <p><small>&copy; 2026 Modas Tavara. Todos los derechos reservados.</small></p>
+        </footer>
+    </body>
+</html>

@@ -1,0 +1,286 @@
+---
+// Página de inicio. Cambia «Nombre de tu negocio» por el nombre real del negocio
+// en el título de la pestaña y en el encabezado principal.
+---
+<html lang="es">
+    <head>
+        <meta charset="utf-8" />
+        <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+        <link rel="icon" href="/favicon.ico" />
+        <meta name="viewport" content="width=device-width" />
+        <meta name="generator" content={Astro.generator} />
+        <title>PRODUCTOS | MODAS TAVARA</title>
+    </head>
+    <body>
+        <header>
+            <div>
+                <a href="/">MODAS TAVARA</a>
+            </div>
+            <nav aria-label="Principal">
+                <ul>
+                    <li><a href="/" aria-current="page">Inicio</a></li>
+                    <li><a href="/productos">Productos</a></li>
+                    <li><a href="/nosotros">Nosotros</a></li>
+                    <li><a href="/contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <h1>NUESTROS PRODUCTOS</h1>
+            <p>Descubre nuestra colección exclusiva para caballero. Trabajamos con marcas originales para ofrecerte la mejor calidad en calzado, ropa y accesorios.</p>
+            
+            <nav aria-label="Categorías de productos">
+                <p><strong>Saltar a la categoría:</strong></p>
+                <ul>
+                    <li><a href="#zapatillas">Zapatillas (Urbanas, Running y Fútbol)</a></li>
+                    <li><a href="#relojes">Relojes G-Shock y Casio</a></li>
+                    <li><a href="#ropa">Ropa Casual y Deportiva</a></li>
+                    <li><a href="#lentes">Lentes de Sol (Ray-Ban y Oakley)</a></li>
+                </ul>
+            </nav>
+
+            <hr />
+
+            <section id="zapatillas">
+                <h2>Zapatillas</h2>
+                <p>El calzado perfecto para cada momento de tu día, con los modelos más icónicos de Nike, Adidas y Puma.</p>
+                
+                <table>
+                    <caption>Zapatillas Urbanas (Streetwear)</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Producto</th>
+                            <th scope="col">Descripción</th>
+                            <th scope="col">Precio</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Nike Air Force 1 '07</strong></td>
+                            <td>El estilo urbano clásico en color blanco puro. Combina con todo.</td>
+                            <td>S/ 499.00</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Adidas Superstar II</strong></td>
+                            <td>El icono de la moda callejera con la clásica punta de goma.</td>
+                            <td>S/ 399.00</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Adidas Samba OG</strong></td>
+                            <td>La zapatilla retro de perfil bajo que domina las tendencias actuales.</td>
+                            <td>S/ 499.00</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Nike Dunk Low</strong></td>
+                            <td>Diseño inspirado en el básquetbol clásico, ideal para el día a día.</td>
+                            <td>S/ 549.00</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <table>
+                    <caption>Zapatillas para Running</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Producto</th>
+                            <th scope="col">Descripción</th>
+                            <th scope="col">Precio</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Nike Air Max Dn</strong></td>
+                            <td>La última tecnología en amortiguación de aire dinámica.</td>
+                            <td>S/ 649.00</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Adidas Adizero Boston 12</strong></td>
+                            <td>Ligeras, rápidas y perfectas para entrenamientos y maratones.</td>
+                            <td>S/ 699.00</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Nike Air Zoom Pegasus 40</strong></td>
+                            <td>El caballo de batalla del running: comodidad y durabilidad probada.</td>
+                            <td>S/ 529.00</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Puma Velocity Nitro</strong></td>
+                            <td>Máxima respuesta y amortiguación gracias a su espuma con nitrógeno.</td>
+                            <td>S/ 499.00</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <table>
+                    <caption>Zapatillas para Fútbol (Chimpunes y Losa)</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Producto</th>
+                            <th scope="col">Descripción</th>
+                            <th scope="col">Precio</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Nike Mercurial Superfly</strong></td>
+                            <td>Diseñadas para la máxima velocidad y agarre en el campo.</td>
+                            <td>S/ 899.00</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Adidas Predator Accuracy</strong></td>
+                            <td>Control absoluto del balón y precisión en cada tiro.</td>
+                            <td>S/ 459.00</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Puma Future Ultimate</strong></td>
+                            <td>Ajuste adaptable y agilidad para los jugadores más creativos.</td>
+                            <td>S/ 799.00</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <a href="#top"><small>Volver arriba</small></a>
+            </section>
+
+            <hr />
+
+            <section id="relojes">
+                <h2>Relojes</h2>
+                <p>Resistencia y puntualidad con los mejores modelos Casio y G-Shock.</p>
+                
+                <table>
+                    <caption>Relojes Clásicos y Deportivos</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Producto</th>
+                            <th scope="col">Descripción</th>
+                            <th scope="col">Precio</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Casio F-91W-1YEG</strong></td>
+                            <td>El clásico digital retro, ligero y resistente al agua.</td>
+                            <td>S/ 99.00</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Casio A168WA</strong></td>
+                            <td>Elegancia vintage en acero inoxidable plateado.</td>
+                            <td>S/ 179.00</td>
+                        </tr>
+                        <tr>
+                            <td><strong>G-Shock DW-5600N</strong></td>
+                            <td>Resistencia absoluta a impactos con diseño cuadrado icónico.</td>
+                            <td>S/ 449.00</td>
+                        </tr>
+                        <tr>
+                            <td><strong>G-Shock GW-M5610U-1ER</strong></td>
+                            <td>Con carga solar y ajuste de hora por radiofrecuencia.</td>
+                            <td>S/ 699.00</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <a href="#top"><small>Volver arriba</small></a>
+            </section>
+
+            <hr />
+
+            <section id="ropa">
+                <h2>Ropa Casual y Deportiva</h2>
+                <p>Vístete a la moda con nuestras marcas top: Levi's, Pionier, Gzuck, Norton y Lois.</p>
+                
+                <table>
+                    <caption>Ropa de Marca</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Producto</th>
+                            <th scope="col">Descripción</th>
+                            <th scope="col">Precio</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Jeans Levi's 501 Original</strong></td>
+                            <td>El jean clásico de corte recto que nunca pasa de moda.</td>
+                            <td>S/ 349.00</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Polos y Casacas Gzuck</strong></td>
+                            <td>Moda skater y urbana con estampados exclusivos y actitud.</td>
+                            <td>S/ 120.00</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Jeans Pionier y Lois</strong></td>
+                            <td>Corte perfecto, comodidad y durabilidad para el uso diario.</td>
+                            <td>S/ 149.00</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Camisas Norton</strong></td>
+                            <td>Estilo casual elegante, ideal para salidas y compromisos.</td>
+                            <td>S/ 129.00</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Buzos Deportivos Puma y Adidas</strong></td>
+                            <td>Conjuntos completos para entrenar o salir cómodo el fin de semana.</td>
+                            <td>S/ 299.00</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <a href="#top"><small>Volver arriba</small></a>
+            </section>
+
+            <hr />
+
+            <section id="lentes">
+                <h2>Lentes de Sol</h2>
+                <p>Protección UV y el mejor estilo con marcas reconocidas mundialmente.</p>
+                
+                <table>
+                    <caption>Lentes Gafas de Sol</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Producto</th>
+                            <th scope="col">Descripción</th>
+                            <th scope="col">Precio</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Ray-Ban Aviator Classic</strong></td>
+                            <td>El modelo icónico de gota con montura metálica. Un clásico atemporal.</td>
+                            <td>S/ 649.00</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Ray-Ban Wayfarer</strong></td>
+                            <td>Pasta gruesa y estilo rebelde que marcó la historia de la moda.</td>
+                            <td>S/ 599.00</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Oakley Holbrook</strong></td>
+                            <td>Diseño americano clásico combinado con tecnología moderna.</td>
+                            <td>S/ 549.00</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Oakley Radar EV Path</strong></td>
+                            <td>Visión ampliada y protección ideal para ciclismo y running.</td>
+                            <td>S/ 799.00</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <a href="#top"><small>Volver arriba</small></a>
+            </section>
+
+        </main>
+
+        <footer>
+            <hr />
+            <address>
+                <strong>MODAS TAVARA</strong><br />
+                Esquina de JR. Piura con JR. Bolognesi<br />
+                Nueva Cajamarca<br />
+                <br />
+                Contacto: <a href="tel:+51900000000">Llamar al 900 000 000</a>
+            </address>
+        </footer>
+    </body>
+</html>
