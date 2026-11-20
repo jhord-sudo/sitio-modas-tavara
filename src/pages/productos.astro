@@ -1,8 +1,9 @@
 ---
 // Página de inicio. Cambia «Nombre de tu negocio» por el nombre real del negocio
 // en el título de la pestaña y en el encabezado principal.
+import '../styles/global.css';
 ---
-<html lang="es">
+<html lang="es" class="scroll-smooth">
     <head>
         <meta charset="utf-8" />
         <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
@@ -11,275 +12,274 @@
         <meta name="generator" content={Astro.generator} />
         <title>PRODUCTOS | MODAS TAVARA</title>
     </head>
-    <body>
-        <header>
-            <div>
-                <a href="/">MODAS TAVARA</a>
-            </div>
-            <nav aria-label="Principal">
-                <ul>
-                    <li><a href="/" aria-current="page">Inicio</a></li>
-                    <li><a href="/productos">Productos</a></li>
-                    <li><a href="/nosotros">Nosotros</a></li>
-                    <li><a href="/contacto">Contacto</a></li>
+    <body id="top" class="bg-white text-gray-800 font-sans text-lg leading-relaxed m-0">
+        
+        <header class="bg-gray-100 text-center py-6 border-b-4 border-red-600 shadow-sm">
+            <h1 class="m-0 font-bold uppercase tracking-wide text-4xl">
+                <a href="/" class="text-black no-underline hover:text-red-600 transition-colors">MODAS TAVARA</a>
+            </h1>
+            
+            <nav aria-label="Principal" class="mt-6">
+                <ul class="flex flex-wrap justify-center gap-5 m-0 p-0 list-none">
+                    <li><a href="/" class="text-gray-600 font-bold px-4 py-2 rounded no-underline transition-colors hover:text-red-600 hover:bg-gray-200">Inicio</a></li>
+                    <li><a href="/productos" aria-current="page" class="bg-red-600 text-white font-bold px-4 py-2 rounded no-underline">Productos</a></li>
+                    <li><a href="/nosotros" class="text-gray-600 font-bold px-4 py-2 rounded no-underline transition-colors hover:text-red-600 hover:bg-gray-200">Nosotros</a></li>
+                    <li><a href="/contacto" class="text-gray-600 font-bold px-4 py-2 rounded no-underline transition-colors hover:text-red-600 hover:bg-gray-200">Contacto</a></li>
                 </ul>
             </nav>
         </header>
 
-        <main>
-            <h1>NUESTROS PRODUCTOS</h1>
-            <p>Descubre nuestra colección exclusiva para caballero. Trabajamos con marcas originales para ofrecerte la mejor calidad en calzado, ropa y accesorios.</p>
+        <main class="max-w-4xl mx-auto px-4 py-10">
+            <h2 class="text-black text-3xl uppercase tracking-wide font-bold mb-6 text-center">NUESTROS PRODUCTOS</h2>
+            <p class="mb-10 text-center max-w-2xl mx-auto text-gray-600">Descubre nuestra colección exclusiva para caballero. Trabajamos con marcas originales para ofrecerte la mejor calidad en calzado, ropa y accesorios.</p>
             
-            <nav aria-label="Categorías de productos">
-                <p><strong>Saltar a la categoría:</strong></p>
-                <ul>
-                    <li><a href="#zapatillas">Zapatillas (Urbanas, Running y Fútbol)</a></li>
-                    <li><a href="#relojes">Relojes G-Shock y Casio</a></li>
-                    <li><a href="#ropa">Ropa Casual y Deportiva</a></li>
-                    <li><a href="#lentes">Lentes de Sol (Ray-Ban y Oakley)</a></li>
+            <nav aria-label="Categorías de productos" class="bg-gray-100 p-6 rounded-lg mb-12 border border-gray-200">
+                <p class="mb-3 text-black text-lg"><strong>Saltar a la categoría:</strong></p>
+                <ul class="list-disc pl-6 space-y-2 text-red-600 font-semibold">
+                    <li><a href="#zapatillas" class="hover:underline hover:text-red-800 transition-colors">Zapatillas (Urbanas, Running y Fútbol)</a></li>
+                    <li><a href="#relojes" class="hover:underline hover:text-red-800 transition-colors">Relojes G-Shock y Casio</a></li>
+                    <li><a href="#ropa" class="hover:underline hover:text-red-800 transition-colors">Ropa Casual y Deportiva</a></li>
+                    <li><a href="#lentes" class="hover:underline hover:text-red-800 transition-colors">Lentes de Sol (Ray-Ban y Oakley)</a></li>
                 </ul>
             </nav>
 
-            <hr />
-
-            <section id="zapatillas">
-                <h2>Zapatillas</h2>
-                <p>El calzado perfecto para cada momento de tu día, con los modelos más icónicos de Nike, Adidas y Puma.</p>
+            <section id="zapatillas" class="mb-14 scroll-mt-10">
+                <h2 class="text-black text-2xl uppercase tracking-wide font-bold mb-2">Zapatillas</h2>
+                <p class="text-gray-600 mb-6">El calzado perfecto para cada momento de tu día, con los modelos más icónicos de Nike, Adidas y Puma.</p>
                 
-                <table>
-                    <caption>Zapatillas Urbanas (Streetwear)</caption>
-                    <thead>
+                <table class="w-full border-collapse mb-8 text-base">
+                    <caption class="text-red-600 font-bold text-xl mb-3 text-left">Zapatillas Urbanas (Streetwear)</caption>
+                    <thead class="bg-gray-100 border-b-2 border-red-600">
                         <tr>
-                            <th scope="col">Producto</th>
-                            <th scope="col">Descripción</th>
-                            <th scope="col">Precio</th>
+                            <th scope="col" class="p-3 text-left text-black font-bold">Producto</th>
+                            <th scope="col" class="p-3 text-left text-black font-bold">Descripción</th>
+                            <th scope="col" class="p-3 text-left text-black font-bold">Precio</th>
                         </tr>
                     </thead>
                     <tbody>
-                        <tr>
-                            <td><strong>Nike Air Force 1 '07</strong></td>
-                            <td>El estilo urbano clásico en color blanco puro. Combina con todo.</td>
-                            <td>S/ 499.00</td>
+                        <tr class="border-b border-gray-200 hover:bg-gray-50 transition-colors">
+                            <td class="p-3 align-top text-gray-800"><strong>Nike Air Force 1 &apos;07</strong></td>
+                            <td class="p-3 align-top text-gray-600">El estilo urbano clásico en color blanco puro. Combina con todo.</td>
+                            <td class="p-3 align-top text-red-600 font-semibold whitespace-nowrap">S/ 499.00</td>
                         </tr>
-                        <tr>
-                            <td><strong>Adidas Superstar II</strong></td>
-                            <td>El icono de la moda callejera con la clásica punta de goma.</td>
-                            <td>S/ 399.00</td>
+                        <tr class="border-b border-gray-200 hover:bg-gray-50 transition-colors">
+                            <td class="p-3 align-top text-gray-800"><strong>Adidas Superstar II</strong></td>
+                            <td class="p-3 align-top text-gray-600">El icono de la moda callejera con la clásica punta de goma.</td>
+                            <td class="p-3 align-top text-red-600 font-semibold whitespace-nowrap">S/ 399.00</td>
                         </tr>
-                        <tr>
-                            <td><strong>Adidas Samba OG</strong></td>
-                            <td>La zapatilla retro de perfil bajo que domina las tendencias actuales.</td>
-                            <td>S/ 499.00</td>
+                        <tr class="border-b border-gray-200 hover:bg-gray-50 transition-colors">
+                            <td class="p-3 align-top text-gray-800"><strong>Adidas Samba OG</strong></td>
+                            <td class="p-3 align-top text-gray-600">La zapatilla retro de perfil bajo que domina las tendencias actuales.</td>
+                            <td class="p-3 align-top text-red-600 font-semibold whitespace-nowrap">S/ 499.00</td>
                         </tr>
-                        <tr>
-                            <td><strong>Nike Dunk Low</strong></td>
-                            <td>Diseño inspirado en el básquetbol clásico, ideal para el día a día.</td>
-                            <td>S/ 549.00</td>
+                        <tr class="border-b border-gray-200 hover:bg-gray-50 transition-colors">
+                            <td class="p-3 align-top text-gray-800"><strong>Nike Dunk Low</strong></td>
+                            <td class="p-3 align-top text-gray-600">Diseño inspirado en el básquetbol clásico, ideal para el día a día.</td>
+                            <td class="p-3 align-top text-red-600 font-semibold whitespace-nowrap">S/ 549.00</td>
                         </tr>
                     </tbody>
                 </table>
 
-                <table>
-                    <caption>Zapatillas para Running</caption>
-                    <thead>
+                <table class="w-full border-collapse mb-8 text-base">
+                    <caption class="text-red-600 font-bold text-xl mb-3 text-left">Zapatillas para Running</caption>
+                    <thead class="bg-gray-100 border-b-2 border-red-600">
                         <tr>
-                            <th scope="col">Producto</th>
-                            <th scope="col">Descripción</th>
-                            <th scope="col">Precio</th>
+                            <th scope="col" class="p-3 text-left text-black font-bold">Producto</th>
+                            <th scope="col" class="p-3 text-left text-black font-bold">Descripción</th>
+                            <th scope="col" class="p-3 text-left text-black font-bold">Precio</th>
                         </tr>
                     </thead>
                     <tbody>
-                        <tr>
-                            <td><strong>Nike Air Max Dn</strong></td>
-                            <td>La última tecnología en amortiguación de aire dinámica.</td>
-                            <td>S/ 649.00</td>
+                        <tr class="border-b border-gray-200 hover:bg-gray-50 transition-colors">
+                            <td class="p-3 align-top text-gray-800"><strong>Nike Air Max Dn</strong></td>
+                            <td class="p-3 align-top text-gray-600">La última tecnología en amortiguación de aire dinámica.</td>
+                            <td class="p-3 align-top text-red-600 font-semibold whitespace-nowrap">S/ 649.00</td>
                         </tr>
-                        <tr>
-                            <td><strong>Adidas Adizero Boston 12</strong></td>
-                            <td>Ligeras, rápidas y perfectas para entrenamientos y maratones.</td>
-                            <td>S/ 699.00</td>
+                        <tr class="border-b border-gray-200 hover:bg-gray-50 transition-colors">
+                            <td class="p-3 align-top text-gray-800"><strong>Adidas Adizero Boston 12</strong></td>
+                            <td class="p-3 align-top text-gray-600">Ligeras, rápidas y perfectas para entrenamientos y maratones.</td>
+                            <td class="p-3 align-top text-red-600 font-semibold whitespace-nowrap">S/ 699.00</td>
                         </tr>
-                        <tr>
-                            <td><strong>Nike Air Zoom Pegasus 40</strong></td>
-                            <td>El caballo de batalla del running: comodidad y durabilidad probada.</td>
-                            <td>S/ 529.00</td>
+                        <tr class="border-b border-gray-200 hover:bg-gray-50 transition-colors">
+                            <td class="p-3 align-top text-gray-800"><strong>Nike Air Zoom Pegasus 40</strong></td>
+                            <td class="p-3 align-top text-gray-600">El caballo de batalla del running: comodidad y durabilidad probada.</td>
+                            <td class="p-3 align-top text-red-600 font-semibold whitespace-nowrap">S/ 529.00</td>
                         </tr>
-                        <tr>
-                            <td><strong>Puma Velocity Nitro</strong></td>
-                            <td>Máxima respuesta y amortiguación gracias a su espuma con nitrógeno.</td>
-                            <td>S/ 499.00</td>
+                        <tr class="border-b border-gray-200 hover:bg-gray-50 transition-colors">
+                            <td class="p-3 align-top text-gray-800"><strong>Puma Velocity Nitro</strong></td>
+                            <td class="p-3 align-top text-gray-600">Máxima respuesta y amortiguación gracias a su espuma con nitrógeno.</td>
+                            <td class="p-3 align-top text-red-600 font-semibold whitespace-nowrap">S/ 499.00</td>
                         </tr>
                     </tbody>
                 </table>
 
-                <table>
-                    <caption>Zapatillas para Fútbol (Chimpunes y Losa)</caption>
-                    <thead>
+                <table class="w-full border-collapse mb-4 text-base">
+                    <caption class="text-red-600 font-bold text-xl mb-3 text-left">Zapatillas para Fútbol (Chimpunes y Losa)</caption>
+                    <thead class="bg-gray-100 border-b-2 border-red-600">
                         <tr>
-                            <th scope="col">Producto</th>
-                            <th scope="col">Descripción</th>
-                            <th scope="col">Precio</th>
+                            <th scope="col" class="p-3 text-left text-black font-bold">Producto</th>
+                            <th scope="col" class="p-3 text-left text-black font-bold">Descripción</th>
+                            <th scope="col" class="p-3 text-left text-black font-bold">Precio</th>
                         </tr>
                     </thead>
                     <tbody>
-                        <tr>
-                            <td><strong>Nike Mercurial Superfly</strong></td>
-                            <td>Diseñadas para la máxima velocidad y agarre en el campo.</td>
-                            <td>S/ 899.00</td>
+                        <tr class="border-b border-gray-200 hover:bg-gray-50 transition-colors">
+                            <td class="p-3 align-top text-gray-800"><strong>Nike Mercurial Superfly</strong></td>
+                            <td class="p-3 align-top text-gray-600">Diseñadas para la máxima velocidad y agarre en el campo.</td>
+                            <td class="p-3 align-top text-red-600 font-semibold whitespace-nowrap">S/ 899.00</td>
                         </tr>
-                        <tr>
-                            <td><strong>Adidas Predator Accuracy</strong></td>
-                            <td>Control absoluto del balón y precisión en cada tiro.</td>
-                            <td>S/ 459.00</td>
+                        <tr class="border-b border-gray-200 hover:bg-gray-50 transition-colors">
+                            <td class="p-3 align-top text-gray-800"><strong>Adidas Predator Accuracy</strong></td>
+                            <td class="p-3 align-top text-gray-600">Control absoluto del balón y precisión en cada tiro.</td>
+                            <td class="p-3 align-top text-red-600 font-semibold whitespace-nowrap">S/ 459.00</td>
                         </tr>
-                        <tr>
-                            <td><strong>Puma Future Ultimate</strong></td>
-                            <td>Ajuste adaptable y agilidad para los jugadores más creativos.</td>
-                            <td>S/ 799.00</td>
+                        <tr class="border-b border-gray-200 hover:bg-gray-50 transition-colors">
+                            <td class="p-3 align-top text-gray-800"><strong>Puma Future Ultimate</strong></td>
+                            <td class="p-3 align-top text-gray-600">Ajuste adaptable y agilidad para los jugadores más creativos.</td>
+                            <td class="p-3 align-top text-red-600 font-semibold whitespace-nowrap">S/ 799.00</td>
                         </tr>
                     </tbody>
                 </table>
-                <a href="#top"><small>Volver arriba</small></a>
+                <a href="#top" class="inline-block text-sm font-bold text-gray-500 hover:text-red-600 transition-colors mt-2">↑ Volver arriba</a>
             </section>
 
-            <hr />
+            <hr class="border-t-2 border-gray-200 my-14" />
 
-            <section id="relojes">
-                <h2>Relojes</h2>
-                <p>Resistencia y puntualidad con los mejores modelos Casio y G-Shock.</p>
+            <section id="relojes" class="mb-14 scroll-mt-10">
+                <h2 class="text-black text-2xl uppercase tracking-wide font-bold mb-2">Relojes</h2>
+                <p class="text-gray-600 mb-6">Resistencia y puntualidad con los mejores modelos Casio y G-Shock.</p>
                 
-                <table>
-                    <caption>Relojes Clásicos y Deportivos</caption>
-                    <thead>
+                <table class="w-full border-collapse mb-4 text-base">
+                    <caption class="text-red-600 font-bold text-xl mb-3 text-left">Relojes Clásicos y Deportivos</caption>
+                    <thead class="bg-gray-100 border-b-2 border-red-600">
                         <tr>
-                            <th scope="col">Producto</th>
-                            <th scope="col">Descripción</th>
-                            <th scope="col">Precio</th>
+                            <th scope="col" class="p-3 text-left text-black font-bold">Producto</th>
+                            <th scope="col" class="p-3 text-left text-black font-bold">Descripción</th>
+                            <th scope="col" class="p-3 text-left text-black font-bold">Precio</th>
                         </tr>
                     </thead>
                     <tbody>
-                        <tr>
-                            <td><strong>Casio F-91W-1YEG</strong></td>
-                            <td>El clásico digital retro, ligero y resistente al agua.</td>
-                            <td>S/ 99.00</td>
+                        <tr class="border-b border-gray-200 hover:bg-gray-50 transition-colors">
+                            <td class="p-3 align-top text-gray-800"><strong>Casio F-91W-1YEG</strong></td>
+                            <td class="p-3 align-top text-gray-600">El clásico digital retro, ligero y resistente al agua.</td>
+                            <td class="p-3 align-top text-red-600 font-semibold whitespace-nowrap">S/ 99.00</td>
                         </tr>
-                        <tr>
-                            <td><strong>Casio A168WA</strong></td>
-                            <td>Elegancia vintage en acero inoxidable plateado.</td>
-                            <td>S/ 179.00</td>
+                        <tr class="border-b border-gray-200 hover:bg-gray-50 transition-colors">
+                            <td class="p-3 align-top text-gray-800"><strong>Casio A168WA</strong></td>
+                            <td class="p-3 align-top text-gray-600">Elegancia vintage en acero inoxidable plateado.</td>
+                            <td class="p-3 align-top text-red-600 font-semibold whitespace-nowrap">S/ 179.00</td>
                         </tr>
-                        <tr>
-                            <td><strong>G-Shock DW-5600N</strong></td>
-                            <td>Resistencia absoluta a impactos con diseño cuadrado icónico.</td>
-                            <td>S/ 449.00</td>
+                        <tr class="border-b border-gray-200 hover:bg-gray-50 transition-colors">
+                            <td class="p-3 align-top text-gray-800"><strong>G-Shock DW-5600N</strong></td>
+                            <td class="p-3 align-top text-gray-600">Resistencia absoluta a impactos con diseño cuadrado icónico.</td>
+                            <td class="p-3 align-top text-red-600 font-semibold whitespace-nowrap">S/ 449.00</td>
                         </tr>
-                        <tr>
-                            <td><strong>G-Shock GW-M5610U-1ER</strong></td>
-                            <td>Con carga solar y ajuste de hora por radiofrecuencia.</td>
-                            <td>S/ 699.00</td>
+                        <tr class="border-b border-gray-200 hover:bg-gray-50 transition-colors">
+                            <td class="p-3 align-top text-gray-800"><strong>G-Shock GW-M5610U-1ER</strong></td>
+                            <td class="p-3 align-top text-gray-600">Con carga solar y ajuste de hora por radiofrecuencia.</td>
+                            <td class="p-3 align-top text-red-600 font-semibold whitespace-nowrap">S/ 699.00</td>
                         </tr>
                     </tbody>
                 </table>
-                <a href="#top"><small>Volver arriba</small></a>
+                <a href="#top" class="inline-block text-sm font-bold text-gray-500 hover:text-red-600 transition-colors mt-2">↑ Volver arriba</a>
             </section>
 
-            <hr />
+            <hr class="border-t-2 border-gray-200 my-14" />
 
-            <section id="ropa">
-                <h2>Ropa Casual y Deportiva</h2>
-                <p>Vístete a la moda con nuestras marcas top: Levi's, Pionier, Gzuck, Norton y Lois.</p>
+            <section id="ropa" class="mb-14 scroll-mt-10">
+                <h2 class="text-black text-2xl uppercase tracking-wide font-bold mb-2">Ropa Casual y Deportiva</h2>
+                <p class="text-gray-600 mb-6">Vístete a la moda con nuestras marcas top: Levi&apos;s, Pionier, Gzuck, Norton y Lois.</p>
                 
-                <table>
-                    <caption>Ropa de Marca</caption>
-                    <thead>
+                <table class="w-full border-collapse mb-4 text-base">
+                    <caption class="text-red-600 font-bold text-xl mb-3 text-left">Ropa de Marca</caption>
+                    <thead class="bg-gray-100 border-b-2 border-red-600">
                         <tr>
-                            <th scope="col">Producto</th>
-                            <th scope="col">Descripción</th>
-                            <th scope="col">Precio</th>
+                            <th scope="col" class="p-3 text-left text-black font-bold">Producto</th>
+                            <th scope="col" class="p-3 text-left text-black font-bold">Descripción</th>
+                            <th scope="col" class="p-3 text-left text-black font-bold">Precio</th>
                         </tr>
                     </thead>
                     <tbody>
-                        <tr>
-                            <td><strong>Jeans Levi's 501 Original</strong></td>
-                            <td>El jean clásico de corte recto que nunca pasa de moda.</td>
-                            <td>S/ 349.00</td>
+                        <tr class="border-b border-gray-200 hover:bg-gray-50 transition-colors">
+                            <td class="p-3 align-top text-gray-800"><strong>Jeans Levi&apos;s 501 Original</strong></td>
+                            <td class="p-3 align-top text-gray-600">El jean clásico de corte recto que nunca pasa de moda.</td>
+                            <td class="p-3 align-top text-red-600 font-semibold whitespace-nowrap">S/ 349.00</td>
                         </tr>
-                        <tr>
-                            <td><strong>Polos y Casacas Gzuck</strong></td>
-                            <td>Moda skater y urbana con estampados exclusivos y actitud.</td>
-                            <td>S/ 120.00</td>
+                        <tr class="border-b border-gray-200 hover:bg-gray-50 transition-colors">
+                            <td class="p-3 align-top text-gray-800"><strong>Polos y Casacas Gzuck</strong></td>
+                            <td class="p-3 align-top text-gray-600">Moda skater y urbana con estampados exclusivos y actitud.</td>
+                            <td class="p-3 align-top text-red-600 font-semibold whitespace-nowrap">S/ 120.00</td>
                         </tr>
-                        <tr>
-                            <td><strong>Jeans Pionier y Lois</strong></td>
-                            <td>Corte perfecto, comodidad y durabilidad para el uso diario.</td>
-                            <td>S/ 149.00</td>
+                        <tr class="border-b border-gray-200 hover:bg-gray-50 transition-colors">
+                            <td class="p-3 align-top text-gray-800"><strong>Jeans Pionier y Lois</strong></td>
+                            <td class="p-3 align-top text-gray-600">Corte perfecto, comodidad y durabilidad para el uso diario.</td>
+                            <td class="p-3 align-top text-red-600 font-semibold whitespace-nowrap">S/ 149.00</td>
                         </tr>
-                        <tr>
-                            <td><strong>Camisas Norton</strong></td>
-                            <td>Estilo casual elegante, ideal para salidas y compromisos.</td>
-                            <td>S/ 129.00</td>
+                        <tr class="border-b border-gray-200 hover:bg-gray-50 transition-colors">
+                            <td class="p-3 align-top text-gray-800"><strong>Camisas Norton</strong></td>
+                            <td class="p-3 align-top text-gray-600">Estilo casual elegante, ideal para salidas y compromisos.</td>
+                            <td class="p-3 align-top text-red-600 font-semibold whitespace-nowrap">S/ 129.00</td>
                         </tr>
-                        <tr>
-                            <td><strong>Buzos Deportivos Puma y Adidas</strong></td>
-                            <td>Conjuntos completos para entrenar o salir cómodo el fin de semana.</td>
-                            <td>S/ 299.00</td>
+                        <tr class="border-b border-gray-200 hover:bg-gray-50 transition-colors">
+                            <td class="p-3 align-top text-gray-800"><strong>Buzos Deportivos Puma y Adidas</strong></td>
+                            <td class="p-3 align-top text-gray-600">Conjuntos completos para entrenar o salir cómodo el fin de semana.</td>
+                            <td class="p-3 align-top text-red-600 font-semibold whitespace-nowrap">S/ 299.00</td>
                         </tr>
                     </tbody>
                 </table>
-                <a href="#top"><small>Volver arriba</small></a>
+                <a href="#top" class="inline-block text-sm font-bold text-gray-500 hover:text-red-600 transition-colors mt-2">↑ Volver arriba</a>
             </section>
 
-            <hr />
+            <hr class="border-t-2 border-gray-200 my-14" />
 
-            <section id="lentes">
-                <h2>Lentes de Sol</h2>
-                <p>Protección UV y el mejor estilo con marcas reconocidas mundialmente.</p>
+            <section id="lentes" class="mb-8 scroll-mt-10">
+                <h2 class="text-black text-2xl uppercase tracking-wide font-bold mb-2">Lentes de Sol</h2>
+                <p class="text-gray-600 mb-6">Protección UV y el mejor estilo con marcas reconocidas mundialmente.</p>
                 
-                <table>
-                    <caption>Lentes Gafas de Sol</caption>
-                    <thead>
+                <table class="w-full border-collapse mb-4 text-base">
+                    <caption class="text-red-600 font-bold text-xl mb-3 text-left">Lentes Gafas de Sol</caption>
+                    <thead class="bg-gray-100 border-b-2 border-red-600">
                         <tr>
-                            <th scope="col">Producto</th>
-                            <th scope="col">Descripción</th>
-                            <th scope="col">Precio</th>
+                            <th scope="col" class="p-3 text-left text-black font-bold">Producto</th>
+                            <th scope="col" class="p-3 text-left text-black font-bold">Descripción</th>
+                            <th scope="col" class="p-3 text-left text-black font-bold">Precio</th>
                         </tr>
                     </thead>
                     <tbody>
-                        <tr>
-                            <td><strong>Ray-Ban Aviator Classic</strong></td>
-                            <td>El modelo icónico de gota con montura metálica. Un clásico atemporal.</td>
-                            <td>S/ 649.00</td>
+                        <tr class="border-b border-gray-200 hover:bg-gray-50 transition-colors">
+                            <td class="p-3 align-top text-gray-800"><strong>Ray-Ban Aviator Classic</strong></td>
+                            <td class="p-3 align-top text-gray-600">El modelo icónico de gota con montura metálica. Un clásico atemporal.</td>
+                            <td class="p-3 align-top text-red-600 font-semibold whitespace-nowrap">S/ 649.00</td>
                         </tr>
-                        <tr>
-                            <td><strong>Ray-Ban Wayfarer</strong></td>
-                            <td>Pasta gruesa y estilo rebelde que marcó la historia de la moda.</td>
-                            <td>S/ 599.00</td>
+                        <tr class="border-b border-gray-200 hover:bg-gray-50 transition-colors">
+                            <td class="p-3 align-top text-gray-800"><strong>Ray-Ban Wayfarer</strong></td>
+                            <td class="p-3 align-top text-gray-600">Pasta gruesa y estilo rebelde que marcó la historia de la moda.</td>
+                            <td class="p-3 align-top text-red-600 font-semibold whitespace-nowrap">S/ 599.00</td>
                         </tr>
-                        <tr>
-                            <td><strong>Oakley Holbrook</strong></td>
-                            <td>Diseño americano clásico combinado con tecnología moderna.</td>
-                            <td>S/ 549.00</td>
+                        <tr class="border-b border-gray-200 hover:bg-gray-50 transition-colors">
+                            <td class="p-3 align-top text-gray-800"><strong>Oakley Holbrook</strong></td>
+                            <td class="p-3 align-top text-gray-600">Diseño americano clásico combinado con tecnología moderna.</td>
+                            <td class="p-3 align-top text-red-600 font-semibold whitespace-nowrap">S/ 549.00</td>
                         </tr>
-                        <tr>
-                            <td><strong>Oakley Radar EV Path</strong></td>
-                            <td>Visión ampliada y protección ideal para ciclismo y running.</td>
-                            <td>S/ 799.00</td>
+                        <tr class="border-b border-gray-200 hover:bg-gray-50 transition-colors">
+                            <td class="p-3 align-top text-gray-800"><strong>Oakley Radar EV Path</strong></td>
+                            <td class="p-3 align-top text-gray-600">Visión ampliada y protección ideal para ciclismo y running.</td>
+                            <td class="p-3 align-top text-red-600 font-semibold whitespace-nowrap">S/ 799.00</td>
                         </tr>
                     </tbody>
                 </table>
-                <a href="#top"><small>Volver arriba</small></a>
+                <a href="#top" class="inline-block text-sm font-bold text-gray-500 hover:text-red-600 transition-colors mt-2">↑ Volver arriba</a>
             </section>
 
         </main>
 
-        <footer>
-            <hr />
-            <address>
-                <strong>MODAS TAVARA</strong><br />
+        <footer class="bg-gray-100 text-center py-10 px-4 border-t-4 border-black mt-10">
+            <address class="not-italic mb-4 text-gray-800 leading-relaxed">
+                <strong class="text-xl uppercase tracking-wide text-black">MODAS TAVARA</strong><br />
                 Esquina de JR. Piura con JR. Bolognesi<br />
                 Nueva Cajamarca<br />
                 <br />
-                Contacto: <a href="tel:+51900000000">Llamar al 900 000 000</a>
+                Contacto: <a href="tel:+51900000000" class="text-red-600 font-bold no-underline hover:text-red-800 hover:underline transition-colors">Llamar al 900 000 000</a>
             </address>
         </footer>
     </body>

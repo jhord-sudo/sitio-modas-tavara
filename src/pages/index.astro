@@ -4,10 +4,8 @@ import fotoLocal from '../assets/local.jpg';
 import fotozapas from '../assets/zapas.jpg';
 import fotoreloj from '../assets/reloj.jpg';
 import fotoropa from '../assets/ropa.jpg';
-
+import '../styles/global.css';
 ---
-
-
 
 <html lang="es">
     <head>
@@ -18,55 +16,72 @@ import fotoropa from '../assets/ropa.jpg';
         <meta name="generator" content={Astro.generator} />
         <title>MODAS TAVARA</title>
     </head>
-    <body>
-        <header>
-            <h1><a href="/">MODAS TAVARA</a></h1>
+    <!-- body: Fondo blanco puro para que el contenido respire -->
+    <body class="bg-blanco-puro text-texto font-texto text-lg leading-relaxed m-0">
+        
+        <!-- header: Fondo blanco humo, sombra sutil y la línea roja abajo -->
+        <header class="bg-blanco-humo text-center py-6 border-b-4 border-rojo shadow-sm">
+            <!-- Título principal ahora en negro -->
+            <h1 class="m-0 font-titulo font-bold uppercase tracking-wide">
+                <a href="/" class="text-negro text-4xl no-underline">MODAS TAVARA</a>
+            </h1>
+            
             <nav aria-label="Principal">
-                <ul>
-                    <li><a href="/" aria-current="page">Inicio</a></li>
-                    <li><a href="/productos">Productos</a></li>
-                    <li><a href="/nosotros">Nosotros</a></li>
-                    <li><a href="/contacto">Contacto</a></li>
+                <ul class="flex justify-center gap-5 m-0 mt-4 p-0 list-none">
+                    <li>
+                        <a href="/" aria-current="page" class="bg-rojo text-blanco-puro font-bold px-4 py-2 rounded no-underline">Inicio</a>
+                    </li>
+                    <li>
+                        <a href="/productos" class="text-gris-oscuro font-bold px-4 py-2 rounded no-underline transition-colors hover:text-rojo hover:bg-gris-claro">Productos</a>
+                    </li>
+                    <li>
+                        <a href="/nosotros" class="text-gris-oscuro font-bold px-4 py-2 rounded no-underline transition-colors hover:text-rojo hover:bg-gris-claro">Nosotros</a>
+                    </li>
+                    <li>
+                        <a href="/contacto" class="text-gris-oscuro font-bold px-4 py-2 rounded no-underline transition-colors hover:text-rojo hover:bg-gris-claro">Contacto</a>
+                    </li>
                 </ul>
             </nav>
         </header>
 
-        <main>
-            <section>
-                <h2>Bienvenidos a MODAS TAVARA</h2>
-                <p><em>Tu estilo. Tus reglas.</em></p>
-                <p>Somos tu mejor opción en Nueva Cajamarca. Nos especializamos en la venta de <strong>zapatillas, relojes y ropa casual y deportiva exclusivamente para caballero</strong>.</p>
-                 <Image src={fotoLocal} alt="local de ventas de modas tavara" width={640} />
-                <p>
-                    <strong>¿Buscas un modelo en especial o quieres ver nuestro catálogo?</strong><br />
-                    <a href="https://wa.me/51900000000" target="_blank">💬 Contactar por WhatsApp</a>
+        <!-- main: Centrado, ancho máximo, espaciado interior -->
+        <main class="max-w-3xl mx-auto px-4 py-8">
+            <section class="mb-10">
+                <h2 class="font-titulo text-negro text-2xl uppercase tracking-wide font-bold mb-4">Bienvenidos a MODAS TAVARA</h2>
+                <p class="mb-4"><em>Tu estilo. Tus reglas.</em></p>
+                <p class="mb-4">Somos tu mejor opción en Nueva Cajamarca. Nos especializamos en la venta de <strong>zapatillas, relojes y ropa casual y deportiva exclusivamente para caballero</strong>.</p>
+                
+                <Image src={fotoLocal} alt="local de ventas de modas tavara" width={640} class="w-full h-auto border-2 border-negro rounded-md my-4" />
+                
+                <p class="mt-6 text-center">
+                    <strong class="block mb-4">¿Buscas un modelo en especial o quieres ver nuestro catálogo?</strong>
+                    <!-- El nuevo botón de WhatsApp adaptado a los colores de tu tienda -->
+                    <a href="https://wa.me/51900000000" target="_blank" class="inline-block rounded-full bg-rojo px-6 py-3 font-semibold text-blanco-puro no-underline transition-colors hover:bg-rojo-oscuro">
+                        💬 Pide por WhatsApp
+                    </a>
                 </p>
             </section>
 
-            <section>
-                <h2>Lo que ofrecemos</h2>
-                     <article>
-						<h3><strong>Zapatillas:</strong> Urbanas, deportivas y las últimas novedades.</h3>
-						<Image src={fotozapas} alt="seccion de zapatillas" width={640} />
-					 </article>
-					 <article>
-						<h3><strong>Ropa:</strong> Pantalones, casacas, polos y camisas.</h3>
-                           <Image src={fotoropa} alt="seccion de ropa" width={640} />
-					 </article>
-					 <article>
-						<h3><strong>Accesorios:</strong> Relojes de alta resistencia y estilo.</h3>
-						<Image src={fotoreloj} alt="seccion de accesorios" width={640} />
-
-					 </article>
-                    
-                    
-                    
+            <section class="mb-10">
+                <h2 class="font-titulo text-negro text-2xl uppercase tracking-wide font-bold mb-6">Lo que ofrecemos</h2>
+                <article class="mb-8">
+                    <h3 class="font-titulo text-negro text-lg uppercase tracking-wide mb-2"><strong>Zapatillas:</strong> Urbanas, deportivas y las últimas novedades.</h3>
+                    <Image src={fotozapas} alt="seccion de zapatillas" width={640} class="w-full h-auto border-2 border-negro rounded-md mt-2" />
+                </article>
+                <article class="mb-8">
+                    <h3 class="font-titulo text-negro text-lg uppercase tracking-wide mb-2"><strong>Ropa:</strong> Pantalones, casacas, polos y camisas.</h3>
+                    <Image src={fotoropa} alt="seccion de ropa" width={640} class="w-full h-auto border-2 border-negro rounded-md mt-2" />
+                </article>
+                <article class="mb-8">
+                    <h3 class="font-titulo text-negro text-lg uppercase tracking-wide mb-2"><strong>Accesorios:</strong> Relojes de alta resistencia y estilo.</h3>
+                    <Image src={fotoreloj} alt="seccion de accesorios" width={640} class="w-full h-auto border-2 border-negro rounded-md mt-2" />
+                </article>
             </section>
 
-            <section>
-                <h2>Nuestras Marcas</h2>
-                <p>Trabajamos con las mejores marcas del mercado para garantizarte calidad y estilo:</p>
-                <ul>
+            <section class="mb-10">
+                <h2 class="font-titulo text-negro text-2xl uppercase tracking-wide font-bold mb-4">Nuestras Marcas</h2>
+                <p class="mb-4">Trabajamos con las mejores marcas del mercado para garantizarte calidad y estilo:</p>
+                <ul class="grid grid-cols-2 gap-3 font-bold m-0 p-0 list-inside text-texto">
                     <li>Nike</li>
                     <li>Adidas</li>
                     <li>Puma</li>
@@ -79,18 +94,18 @@ import fotoropa from '../assets/ropa.jpg';
             </section>
         </main>
 
-        <footer>
-            <hr />
-            <h2>Encuéntranos</h2>
-            <address>
+        <!-- footer: Fondo gris claro, borde superior negro -->
+        <footer class="bg-blanco-humo text-center py-8 px-4 border-t-[3px] border-negro mt-8">
+            <h2 class="font-titulo text-negro text-xl uppercase tracking-wide font-bold mb-4">Encuéntranos</h2>
+            <address class="not-italic mb-4 text-texto">
                 Esquina de JR. Piura con JR. Bolognesi<br />
                 Nueva Cajamarca<br />
                 <br />
                 <strong>Atención al Cliente:</strong><br />
-                📞 <a href="tel:+51900000000">Llamar al 900 000 000</a><br />
-                💬 <a href="https://wa.me/51900000000" target="_blank">Escríbenos por WhatsApp</a>
+                📞 <a href="tel:+51900000000" class="text-rojo font-bold no-underline hover:text-rojo-oscuro hover:underline">Llamar al 900 000 000</a><br />
+                💬 <a href="https://wa.me/51900000000" target="_blank" class="text-rojo font-bold no-underline hover:text-rojo-oscuro hover:underline">Escríbenos por WhatsApp</a>
             </address>
-            <p><small>&copy; 2026 Modas Tavara. Todos los derechos reservados.</small></p>
+            <p class="text-sm text-gris-oscuro"><small>&copy; 2026 Modas Tavara. Todos los derechos reservados.</small></p>
         </footer>
     </body>
 </html>

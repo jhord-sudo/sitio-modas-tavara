@@ -1,4 +1,7 @@
-<html lang="es">
+---
+import '../styles/global.css';
+---
+<html lang="es" class="scroll-smooth">
     <head>
         <meta charset="utf-8" />
         <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
@@ -7,105 +10,107 @@
         <meta name="generator" content={Astro.generator} />
         <title>CONTACTO | MODAS TAVARA</title>
     </head>
-    <body>
-        <header>
-            <!-- CORRECCIÓN: Se reemplazó el <h1> por un <div> con <strong> -->
-            <div><strong><a href="/">MODAS TAVARA</a></strong></div>
-            <nav aria-label="Principal">
-                <ul>
-                    <li><a href="/">Inicio</a></li>
-                    <li><a href="/productos">Productos</a></li>
-                    <li><a href="/nosotros">Nosotros</a></li>
-                    <li><a href="/contacto" aria-current="page">Contacto</a></li>
+    <body class="bg-white text-gray-800 font-sans text-lg leading-relaxed m-0">
+        
+        <header class="bg-gray-100 text-center py-6 border-b-4 border-red-600 shadow-sm">
+            <div class="m-0 font-bold uppercase tracking-wide text-4xl">
+                <a href="/" class="text-black no-underline hover:text-red-600 transition-colors">MODAS TAVARA</a>
+            </div>
+            
+            <nav aria-label="Principal" class="mt-6">
+                <ul class="flex flex-wrap justify-center gap-5 m-0 p-0 list-none">
+                    <li><a href="/" class="text-gray-600 font-bold px-4 py-2 rounded no-underline transition-colors hover:text-red-600 hover:bg-gray-200">Inicio</a></li>
+                    <li><a href="/productos" class="text-gray-600 font-bold px-4 py-2 rounded no-underline transition-colors hover:text-red-600 hover:bg-gray-200">Productos</a></li>
+                    <li><a href="/nosotros" class="text-gray-600 font-bold px-4 py-2 rounded no-underline transition-colors hover:text-red-600 hover:bg-gray-200">Nosotros</a></li>
+                    <li><a href="/contacto" aria-current="page" class="bg-red-600 text-white font-bold px-4 py-2 rounded no-underline">Contacto</a></li>
                 </ul>
             </nav>
         </header>
 
-        <main>
-            <!-- Este es ahora el ÚNICO <h1> de toda la página -->
-            <h1>COMUNÍCATE CON NOSOTROS</h1>
-            <p>¿Tienes alguna duda sobre nuestras zapatillas, tallas o disponibilidad de marcas? Estamos aquí para ayudarte. Contáctanos por cualquiera de nuestros canales.</p>
+        <main class="max-w-4xl mx-auto px-4 py-10">
+            <h1 class="text-black text-3xl uppercase tracking-wide font-bold mb-6 text-center">COMUNÍCATE CON NOSOTROS</h1>
+            <p class="mb-10 text-center max-w-2xl mx-auto text-gray-600">¿Tienes alguna duda sobre nuestras zapatillas, tallas o disponibilidad de marcas? Estamos aquí para ayudarte. Contáctanos por cualquiera de nuestros canales.</p>
 
-            <hr />
+            <hr class="border-t-2 border-gray-200 my-10" />
 
-            <section>
-                <h2>Atención Directa y Rápida</h2>
-                <p>Para consultas inmediatas, catálogos o reservas, utiliza nuestros canales directos:</p>
-                <ul>
-                    <li><strong>Teléfono:</strong> <a href="tel:+51900000000">Llamar al 900 000 000</a></li>
-                    <li><strong>WhatsApp:</strong> <a href="https://wa.me/51900000000">Pide por WhatsApp</a></li>
+            <section class="mb-12">
+                <h2 class="text-black text-2xl uppercase tracking-wide font-bold mb-4">Atención Directa y Rápida</h2>
+                <p class="text-gray-600 mb-4">Para consultas inmediatas, catálogos o reservas, utiliza nuestros canales directos:</p>
+                <ul class="list-disc pl-6 space-y-3 text-gray-800 mb-6">
+                    <li><strong>Teléfono:</strong> <a href="tel:+51900000000" class="text-red-600 font-bold no-underline hover:text-red-800 hover:underline transition-colors">Llamar al 900 000 000</a></li>
+                    <li><strong>WhatsApp:</strong> <a href="https://wa.me/51900000000" class="text-red-600 font-bold no-underline hover:text-red-800 hover:underline transition-colors">Pide por WhatsApp</a></li>
                 </ul>
-                <p><em>Horario de atención: Lunes a Domingo de 8:00 AM a 10:00 PM.</em></p>
+                <p class="text-gray-500 text-base italic bg-gray-50 p-4 rounded border-l-4 border-red-600">Horario de atención: Lunes a Domingo de 8:00 AM a 10:00 PM.</p>
             </section>
 
-            <hr />
+            <hr class="border-t-2 border-gray-200 my-10" />
 
-            <section>
-                <h2>Visítanos en Tienda</h2>
-                <p>Te esperamos para que te pruebes los mejores modelos en persona:</p>
-                <address>
-                    <strong>MODAS TAVARA</strong><br />
+            <section class="mb-12">
+                <h2 class="text-black text-2xl uppercase tracking-wide font-bold mb-4">Visítanos en Tienda</h2>
+                <p class="text-gray-600 mb-6">Te esperamos para que te pruebes los mejores modelos en persona:</p>
+                
+                <address class="not-italic mb-6 text-gray-800 leading-relaxed bg-gray-100 p-6 rounded-lg border border-gray-200">
+                    <strong class="text-xl text-black">MODAS TAVARA</strong><br />
                     Esquina de JR. Piura con JR. Bolognesi<br />
                     Nueva Cajamarca, San Martín<br />
                     Perú
                 </address>
-                <iframe 
+                
+                <div class="w-full h-auto rounded-lg overflow-hidden shadow-md border-2 border-gray-200">
+                    <iframe 
                         src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d248.02428140337915!2d-77.3093289686788!3d-5.941073011815168!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1ses!2spe!4v1795073495671!5m2!1ses!2spe"
                         title="Mapa de como llegar a modas Tavara"
-                        width="600" 
-                        height="450" 
-                        style="border:0;" 
+                        class="w-full h-[450px] border-0"
                         allowfullscreen="" 
                         loading="lazy" 
                         referrerpolicy="strict-origin-when-cross-origin">
                     </iframe>
+                </div>
             </section>
 
-            <hr />
+            <hr class="border-t-2 border-gray-200 my-10" />
 
-            <section>
-                <h2>Envíanos un Mensaje</h2>
-                <p>Si prefieres, déjanos tus datos y te responderemos lo más pronto posible:</p>
+            <section class="mb-12">
+                <h2 class="text-black text-2xl uppercase tracking-wide font-bold mb-4">Envíanos un Mensaje</h2>
+                <p class="text-gray-600 mb-8">Si prefieres, déjanos tus datos y te responderemos lo más pronto posible:</p>
                 
-                <!-- Formulario de contacto en HTML puro -->
-                <form action="#" method="POST">
-                    <p>
-                        <label for="nombre">Nombre completo:</label><br />
-                        <input type="text" id="nombre" name="nombre" placeholder="Ej. Juan Pérez" required />
-                    </p>
+                <form action="#" method="POST" class="bg-gray-100 p-8 rounded-lg border border-gray-200 shadow-sm">
+                    <div class="mb-5">
+                        <label for="nombre" class="block font-bold text-gray-800 mb-2">Nombre completo:</label>
+                        <input type="text" id="nombre" name="nombre" placeholder="Ej. Juan Pérez" required class="w-full p-3 border border-gray-300 rounded focus:outline-none focus:border-red-600 focus:ring-1 focus:ring-red-600 bg-white" />
+                    </div>
                     
-                    <p>
-                        <label for="telefono">Número de celular:</label><br />
-                        <input type="tel" id="telefono" name="telefono" placeholder="Tu número" required />
-                    </p>
+                    <div class="mb-5">
+                        <label for="telefono" class="block font-bold text-gray-800 mb-2">Número de celular:</label>
+                        <input type="tel" id="telefono" name="telefono" placeholder="Tu número" required class="w-full p-3 border border-gray-300 rounded focus:outline-none focus:border-red-600 focus:ring-1 focus:ring-red-600 bg-white" />
+                    </div>
                     
-                    <p>
-                        <label for="interes">¿En qué estás interesado?</label><br />
-                        <select id="interes" name="interes">
+                    <div class="mb-5">
+                        <label for="interes" class="block font-bold text-gray-800 mb-2">¿En qué estás interesado?</label>
+                        <select id="interes" name="interes" class="w-full p-3 border border-gray-300 rounded focus:outline-none focus:border-red-600 focus:ring-1 focus:ring-red-600 bg-white cursor-pointer">
                             <option value="zapatillas">Zapatillas (Urbanas, Running, Fútbol)</option>
                             <option value="ropa">Ropa (Jeans, Polos, Casacas)</option>
                             <option value="relojes">Relojes (G-Shock, Casio)</option>
                             <option value="lentes">Lentes (Ray-Ban, Oakley)</option>
                             <option value="otro">Otras consultas</option>
                         </select>
-                    </p>
+                    </div>
                     
-                    <p>
-                        <label for="mensaje">Mensaje:</label><br />
-                        <textarea id="mensaje" name="mensaje" rows="4" cols="50" placeholder="Escribe tu consulta aquí..." required></textarea>
-                    </p>
+                    <div class="mb-6">
+                        <label for="mensaje" class="block font-bold text-gray-800 mb-2">Mensaje:</label>
+                        <textarea id="mensaje" name="mensaje" rows="4" placeholder="Escribe tu consulta aquí..." required class="w-full p-3 border border-gray-300 rounded focus:outline-none focus:border-red-600 focus:ring-1 focus:ring-red-600 bg-white resize-y"></textarea>
+                    </div>
                     
-                    <p>
-                        <button type="submit">Enviar Mensaje</button>
-                        <button type="reset">Limpiar Formulario</button>
-                    </p>
+                    <div class="flex flex-wrap gap-4 mt-2">
+                        <button type="submit" class="bg-red-600 text-white font-bold py-3 px-6 rounded hover:bg-red-700 transition-colors cursor-pointer border-none flex-1 min-w-[200px]">Enviar Mensaje</button>
+                        <button type="reset" class="bg-gray-300 text-gray-800 font-bold py-3 px-6 rounded hover:bg-gray-400 transition-colors cursor-pointer border-none flex-1 min-w-[200px]">Limpiar Formulario</button>
+                    </div>
                 </form>
             </section>
         </main>
 
-        <footer>
-            <hr />
-            <p><small>&copy; 2026 Modas Tavara. Todos los derechos reservados.</small></p>
+        <footer class="bg-gray-100 text-center py-8 px-4 border-t-4 border-black mt-10">
+            <p class="m-0 text-gray-600 font-medium"><small>&copy; 2026 Modas Tavara. Todos los derechos reservados.</small></p>
         </footer>
     </body>
 </html>

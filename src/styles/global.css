@@ -1,0 +1,25 @@
+/* Importaciones de fuentes de Fontsource */
+@import "@fontsource/fraunces/600.css";
+@import "@fontsource/inter/400.css";
+@import "@fontsource/inter/600.css";
+
+/* Tu configuración de Tailwind y variables */
+@import "tailwindcss";
+
+@theme {
+    /* Los colores principales de la tienda */
+    --color-blanco-humo: #f5f5f5;
+    --color-negro: #000000;
+    --color-rojo: #cc0000;
+
+    /* Tonos de apoyo para el texto, fondos secundarios y estados hover */
+    --color-blanco-puro: #ffffff;
+    --color-texto: #222222; /* 🔥 ¡AQUÍ ESTÁ LA VARIABLE QUE FALTABA! */
+    --color-gris-oscuro: #333333; 
+    --color-rojo-oscuro: #990000; 
+    --color-gris-claro: #e5e5e5; 
+
+    /* Las fuentes, cargadas correctamente */
+    --font-titulo: "Fraunces", Georgia, serif;
+    --font-texto: "Inter", system-ui, sans-serif;
+}
