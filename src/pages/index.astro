@@ -1,9 +1,15 @@
 ---
+// Inicio de Modas Tavara.
+// Las fotos viven en src/assets y se importan para que Astro las optimice.
 import { Image } from 'astro:assets';
 import fotoLocal from '../assets/local.jpg';
-import fotozapas from '../assets/zapas.jpg';
-import fotoreloj from '../assets/reloj.jpg';
-import fotoropa from '../assets/ropa.jpg';
+
+// El molde de página pone el <head>, la cabecera, el pie, las fuentes y los estilos.
+import Layout from '../layouts/Layout.astro';
+// La tarjeta es un componente: se escribe una vez y se usa con distintos datos.
+import Tarjeta from '../components/Tarjeta.astro';
+// Las tarjetas del inicio vienen del archivo de datos.
+import { ofrecemos } from '../data/productos.js';
 
 import logoNike from '../assets/nike.jpg';
 import logoAdidas from '../assets/adidas.jpg';
@@ -14,155 +20,97 @@ import logoPionier from '../assets/pionier.jpg';
 import logoNorton from '../assets/norton.png';
 import logoLois from '../assets/lois.jpg';
 
-import '../styles/global.css';
-
 const marcas = [
-    { nombre: 'Nike', logo: logoNike },
-    { nombre: 'Adidas', logo: logoAdidas },
-    { nombre: 'Puma', logo: logoPuma },
-    { nombre: "Levi's", logo: logoLevis },
-    { nombre: 'Gzuck', logo: logoGzuck },
-    { nombre: 'Pionier', logo: logoPionier },
-    { nombre: 'Norton', logo: logoNorton },
-    { nombre: 'Lois', logo: logoLois },
+	{ nombre: 'Nike', logo: logoNike },
+	{ nombre: 'Adidas', logo: logoAdidas },
+	{ nombre: 'Puma', logo: logoPuma },
+	{ nombre: "Levi's", logo: logoLevis },
+	{ nombre: 'Gzuck', logo: logoGzuck },
+	{ nombre: 'Pionier', logo: logoPionier },
+	{ nombre: 'Norton', logo: logoNorton },
+	{ nombre: 'Lois', logo: logoLois },
 ];
 ---
 
-<html lang="es">
-    <head>
-        <meta charset="utf-8" />
-        <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-        <link rel="icon" href="/favicon.ico" />
-        <meta name="viewport" content="width=device-width, initial-scale=1" />
-        <meta name="generator" content={Astro.generator} />
-        <title>MODAS TAVARA</title>
-    </head>
-    <body class="bg-blanco-puro text-texto font-texto text-lg leading-relaxed m-0 overflow-x-clip">
-        
-        <header class="w-full bg-blanco-humo border-b-4 border-rojo shadow-sm">
-            <div class="mx-auto flex max-w-6xl flex-col items-center gap-3 px-4 py-4 sm:flex-row sm:items-center sm:justify-between sm:px-6">
-                <a href="/" class="font-titulo text-2xl font-bold uppercase tracking-wide text-negro no-underline">MODAS TAVARA</a>
-                
-                <nav aria-label="Principal" class="w-full sm:w-auto">
-                    <ul class="flex flex-wrap justify-center gap-x-2 gap-y-2 m-0 p-0 list-none sm:justify-end sm:gap-x-4 md:gap-x-6">
-                        <li>
-                            <a href="/" aria-current="page" class="inline-block bg-rojo text-blanco-puro text-sm sm:text-base font-bold px-2.5 py-1.5 sm:px-4 sm:py-2 rounded no-underline">Inicio</a>
-                        </li>
-                        <li>
-                            <a href="/productos" class="inline-block text-gris-oscuro text-sm sm:text-base font-bold px-2.5 py-1.5 sm:px-4 sm:py-2 rounded no-underline transition-colors hover:text-rojo hover:bg-gris-claro">Productos</a>
-                        </li>
-                        <li>
-                            <a href="/nosotros" class="inline-block text-gris-oscuro text-sm sm:text-base font-bold px-2.5 py-1.5 sm:px-4 sm:py-2 rounded no-underline transition-colors hover:text-rojo hover:bg-gris-claro">Nosotros</a>
-                        </li>
-                        <li>
-                            <a href="/contacto" class="inline-block text-gris-oscuro text-sm sm:text-base font-bold px-2.5 py-1.5 sm:px-4 sm:py-2 rounded no-underline transition-colors hover:text-rojo hover:bg-gris-claro">Contacto</a>
-                        </li>
-                    </ul>
-                </nav>
-            </div>
-        </header>
+<Layout
+	title="MODAS TAVARA | Moda para caballero en Nueva Cajamarca"
+	description="Zapatillas, relojes y ropa casual y deportiva para caballero en Nueva Cajamarca. Visítanos en la esquina de Jr. Piura con Jr. Bolognesi o pide por WhatsApp."
+	pagina="/"
+>
+	<main class="mx-auto max-w-6xl px-4 py-10 sm:px-6 md:py-16">
+		<section class="mb-12 grid items-center gap-8 md:grid-cols-2 lg:gap-10">
+			<div>
+				<h1 class="font-titulo text-negro text-4xl sm:text-5xl lg:text-6xl leading-tight uppercase tracking-wide font-bold mb-3">Bienvenidos a MODAS TAVARA</h1>
+				<p class="mb-4 text-rojo font-semibold"><em>Tu estilo. Tus reglas.</em></p>
+				<p class="mb-6">Somos tu mejor opción en Nueva Cajamarca. Nos especializamos en la venta de <strong>zapatillas, relojes y ropa casual y deportiva exclusivamente para caballero</strong>.</p>
+				
+				<div class="flex flex-wrap gap-3">
+					<a href="https://wa.me/51900000000" target="_blank" class="inline-block rounded-full bg-rojo px-6 py-3 font-semibold text-blanco-puro no-underline transition-colors hover:bg-rojo-oscuro">
+						💬 Pide por WhatsApp
+					</a>
+				</div>
+			</div>
+			
+			<div>
+				<Image src={fotoLocal} alt="Local de ventas de Modas Tavara" width={640} class="aspect-4/3 w-full object-cover border-2 border-negro rounded-lg shadow-sm" />
+			</div>
+		</section>
 
-        <main class="mx-auto max-w-6xl px-4 py-10 sm:px-6 md:py-16">
-            <section class="mb-12 grid items-center gap-8 md:grid-cols-2 lg:gap-10">
-                <div>
-                    <h1 class="font-titulo text-negro text-4xl sm:text-5xl lg:text-6xl leading-tight uppercase tracking-wide font-bold mb-3">Bienvenidos a MODAS TAVARA</h1>
-                    <p class="mb-4 text-rojo font-semibold"><em>Tu estilo. Tus reglas.</em></p>
-                    <p class="mb-6">Somos tu mejor opción en Nueva Cajamarca. Nos especializamos en la venta de <strong>zapatillas, relojes y ropa casual y deportiva exclusivamente para caballero</strong>.</p>
-                    
-                    <div class="flex flex-wrap gap-3">
-                        <a href="https://wa.me/51900000000" target="_blank" class="inline-block rounded-full bg-rojo px-6 py-3 font-semibold text-blanco-puro no-underline transition-colors hover:bg-rojo-oscuro">
-                            💬 Pide por WhatsApp
-                        </a>
-                    </div>
-                </div>
-                
-                <div>
-                    <Image src={fotoLocal} alt="local de ventas de modas tavara" width={640} class="aspect-4/3 w-full object-cover border-2 border-negro rounded-lg shadow-sm" />
-                </div>
-            </section>
+		<!-- Productos -->
+		<section class="mb-12">
+			<div class="mb-6 flex flex-wrap items-end justify-between gap-4">
+				<h2 class="m-0 font-titulo text-negro text-2xl uppercase tracking-wide font-bold">Lo que ofrecemos</h2>
+				<a href="/productos" class="font-semibold text-rojo no-underline hover:text-rojo-oscuro hover:underline">
+					Ver todos los productos →
+				</a>
+			</div>
+			
+			<div class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+				{ofrecemos.map((item) => (
+					<Tarjeta
+						nombre={item.nombre}
+						descripcion={item.descripcion}
+						foto={item.foto}
+						alt={item.alt}
+					/>
+				))}
+			</div>
+		</section>
 
-            <!-- Productos -->
-            <section class="mb-12">
-                <div class="mb-6 flex flex-wrap items-end justify-between gap-4">
-                    <h2 class="m-0 font-titulo text-negro text-2xl uppercase tracking-wide font-bold">Lo que ofrecemos</h2>
-                    <a href="/productos" class="font-semibold text-rojo no-underline hover:text-rojo-oscuro hover:underline">
-                        Ver todos los productos →
-                    </a>
-                </div>
-                
-                <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-                    <article class="flex flex-col overflow-hidden rounded-lg border border-gris-claro bg-blanco-humo shadow-sm">
-                        <Image src={fotozapas} alt="seccion de zapatillas" width={640} class="aspect-4/3 w-full object-cover" />
-                        <div class="flex flex-1 flex-col p-4">
-                            <h3 class="font-titulo text-negro text-lg uppercase tracking-wide font-bold">Zapatillas</h3>
-                            <p class="mt-2 text-base text-texto">Urbanas, deportivas y las últimas novedades.</p>
-                        </div>
-                    </article>
+		<!-- Marcas -->
+		<section class="mb-12">
+			<h2 class="font-titulo text-negro text-2xl uppercase tracking-wide font-bold mb-4">Nuestras Marcas</h2>
+			<p class="mb-6">Trabajamos con las mejores marcas del mercado para garantizarte calidad y estilo:</p>
+			<ul class="grid grid-cols-2 gap-4 sm:grid-cols-4 m-0 p-0 list-none">
+				{marcas.map((marca) => (
+					<li class="flex h-28 items-center justify-center rounded-lg border border-gris-claro bg-blanco-puro px-4 py-3 shadow-sm transition-colors hover:border-rojo">
+						<Image
+							src={marca.logo}
+							alt={`Logo de ${marca.nombre}`}
+							width={310}
+							class="h-auto w-auto max-h-14 max-w-[154px] object-contain"
+						/>
+					</li>
+				))}
+			</ul>
+		</section>
 
-                    <article class="flex flex-col overflow-hidden rounded-lg border border-gris-claro bg-blanco-humo shadow-sm">
-                        <Image src={fotoropa} alt="seccion de ropa" width={640} class="aspect-4/3 w-full object-cover" />
-                        <div class="flex flex-1 flex-col p-4">
-                            <h3 class="font-titulo text-negro text-lg uppercase tracking-wide font-bold">Ropa</h3>
-                            <p class="mt-2 text-base text-texto">Pantalones, casacas, polos y camisas.</p>
-                        </div>
-                    </article>
+		<!-- Visítanos -->
+		<section class="mb-10">
+			<h2 class="font-titulo text-negro text-2xl uppercase tracking-wide font-bold mb-6">Visítanos</h2>
+			<div class="grid gap-6 md:grid-cols-2">
+				<div class="rounded-lg border border-gris-claro bg-blanco-humo p-6 shadow-sm">
+					<h3 class="font-titulo text-negro text-xl uppercase tracking-wide font-bold mb-3">Horario de atención</h3>
+					<p class="mb-2 text-base"><strong>Lunes a Sábado:</strong> 9:00 a.m. – 8:00 p.m.</p>
+					<p class="m-0 text-base"><strong>Domingos:</strong> 9:00 a.m. – 2:00 p.m.</p>
+				</div>
 
-                    <article class="flex flex-col overflow-hidden rounded-lg border border-gris-claro bg-blanco-humo shadow-sm">
-                        <Image src={fotoreloj} alt="seccion de accesorios" width={640} class="aspect-4/3 w-full object-cover" />
-                        <div class="flex flex-1 flex-col p-4">
-                            <h3 class="font-titulo text-negro text-lg uppercase tracking-wide font-bold">Accesorios</h3>
-                            <p class="mt-2 text-base text-texto">Relojes de alta resistencia y estilo.</p>
-                        </div>
-                    </article>
-                </div>
-            </section>
-
-            <!-- Marcas -->
-            <section class="mb-12">
-                <h2 class="font-titulo text-negro text-2xl uppercase tracking-wide font-bold mb-4">Nuestras Marcas</h2>
-                <p class="mb-6">Trabajamos con las mejores marcas del mercado para garantizarte calidad y estilo:</p>
-                <ul class="grid grid-cols-2 gap-4 sm:grid-cols-4 m-0 p-0 list-none">
-                    {marcas.map((marca) => (
-                        <li class="flex h-28 items-center justify-center rounded-lg border border-gris-claro bg-blanco-puro px-4 py-3 shadow-sm transition-colors hover:border-rojo">
-                            <Image
-                                src={marca.logo}
-                                alt={`Logo de ${marca.nombre}`}
-                                width={310}
-                                class="h-auto w-auto max-h-14 max-w-[154px] object-contain"
-                            />
-                        </li>
-                    ))}
-                </ul>
-            </section>
-
-            <!-- Visítanos -->
-            <section class="mb-10">
-                <h2 class="font-titulo text-negro text-2xl uppercase tracking-wide font-bold mb-6">Visítanos</h2>
-                <div class="grid gap-6 md:grid-cols-2">
-                    <div class="rounded-lg border border-gris-claro bg-blanco-humo p-6 shadow-sm">
-                        <h3 class="font-titulo text-negro text-xl uppercase tracking-wide font-bold mb-3">Horario de atención</h3>
-                        <p class="mb-2 text-base"><strong>Lunes a Sábado:</strong> 9:00 a.m. – 8:00 p.m.</p>
-                        <p class="m-0 text-base"><strong>Domingos:</strong> 9:00 a.m. – 2:00 p.m.</p>
-                    </div>
-
-                    <div class="rounded-lg border border-gris-claro bg-blanco-humo p-6 shadow-sm">
-                        <h3 class="font-titulo text-negro text-xl uppercase tracking-wide font-bold mb-3">Dirección</h3>
-                        <p class="mb-2 text-base">Esquina de JR. Piura con JR. Bolognesi</p>
-                        <p class="m-0 text-base text-gris-oscuro">Nueva Cajamarca, San Martín</p>
-                    </div>
-                </div>
-            </section>
-        </main>
-
-        <footer class="bg-blanco-humo border-t-[3px] border-negro mt-8">
-            <div class="mx-auto flex max-w-6xl flex-col gap-4 px-4 py-10 sm:px-6 md:flex-row md:items-start md:justify-between md:gap-8">
-                <address class="not-italic text-texto">
-                    <strong>Atención al Cliente:</strong><br />
-                    📞 <a href="tel:+51900000000" class="text-rojo font-bold no-underline hover:text-rojo-oscuro hover:underline">Llamar al 900 000 000</a><br />
-                    💬 <a href="https://wa.me/51900000000" target="_blank" class="text-rojo font-bold no-underline hover:text-rojo-oscuro hover:underline">Escríbenos por WhatsApp</a>
-                </address>
-                <p class="m-0 text-sm text-gris-oscuro"><small>&copy; 2026 Modas Tavara. Todos los derechos reservados.</small></p>
-            </div>
-        </footer>
-    </body>
-</html>
+				<div class="rounded-lg border border-gris-claro bg-blanco-humo p-6 shadow-sm">
+					<h3 class="font-titulo text-negro text-xl uppercase tracking-wide font-bold mb-3">Dirección</h3>
+					<p class="mb-2 text-base">Esquina de JR. Piura con JR. Bolognesi</p>
+					<p class="m-0 text-base text-gris-oscuro">Nueva Cajamarca, San Martín</p>
+				</div>
+			</div>
+		</section>
+	</main>
+</Layout>

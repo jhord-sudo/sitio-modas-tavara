@@ -1,0 +1,53 @@
+---
+// La cabecera de todas las páginas. Recibe por props «pagina», la dirección de la página que se
+// está viendo, y marca ese enlace del menú con aria-current="page". Las clases
+// aria-[current=page]:* aplican el fondo rojo y texto blanco solo al enlace activo.
+const { pagina } = Astro.props;
+---
+
+<header class="w-full bg-blanco-humo border-b-4 border-rojo shadow-sm">
+    <div class="mx-auto flex max-w-6xl flex-col items-center gap-3 px-4 py-4 sm:flex-row sm:items-center sm:justify-between sm:px-6">
+        <a href="/" class="font-titulo text-2xl font-bold uppercase tracking-wide text-negro no-underline">MODAS TAVARA</a>
+
+        <nav aria-label="Principal" class="w-full sm:w-auto">
+            <ul class="flex flex-wrap justify-center gap-x-2 gap-y-2 m-0 p-0 list-none sm:justify-end sm:gap-x-4 md:gap-x-6">
+                <li>
+                    <a
+                        href="/"
+                        aria-current={pagina === '/' ? 'page' : undefined}
+                        class="inline-block text-gris-oscuro text-sm sm:text-base font-bold px-2.5 py-1.5 sm:px-4 sm:py-2 rounded no-underline transition-colors hover:text-rojo hover:bg-gris-claro aria-[current=page]:bg-rojo aria-[current=page]:text-blanco-puro aria-[current=page]:hover:bg-rojo aria-[current=page]:hover:text-blanco-puro"
+                    >
+                        Inicio
+                    </a>
+                </li>
+                <li>
+                    <a
+                        href="/productos"
+                        aria-current={pagina === '/productos' ? 'page' : undefined}
+                        class="inline-block text-gris-oscuro text-sm sm:text-base font-bold px-2.5 py-1.5 sm:px-4 sm:py-2 rounded no-underline transition-colors hover:text-rojo hover:bg-gris-claro aria-[current=page]:bg-rojo aria-[current=page]:text-blanco-puro aria-[current=page]:hover:bg-rojo aria-[current=page]:hover:text-blanco-puro"
+                    >
+                        Productos
+                    </a>
+                </li>
+                <li>
+                    <a
+                        href="/nosotros"
+                        aria-current={pagina === '/nosotros' ? 'page' : undefined}
+                        class="inline-block text-gris-oscuro text-sm sm:text-base font-bold px-2.5 py-1.5 sm:px-4 sm:py-2 rounded no-underline transition-colors hover:text-rojo hover:bg-gris-claro aria-[current=page]:bg-rojo aria-[current=page]:text-blanco-puro aria-[current=page]:hover:bg-rojo aria-[current=page]:hover:text-blanco-puro"
+                    >
+                        Nosotros
+                    </a>
+                </li>
+                <li>
+                    <a
+                        href="/contacto"
+                        aria-current={pagina === '/contacto' ? 'page' : undefined}
+                        class="inline-block text-gris-oscuro text-sm sm:text-base font-bold px-2.5 py-1.5 sm:px-4 sm:py-2 rounded no-underline transition-colors hover:text-rojo hover:bg-gris-claro aria-[current=page]:bg-rojo aria-[current=page]:text-blanco-puro aria-[current=page]:hover:bg-rojo aria-[current=page]:hover:text-blanco-puro"
+                    >
+                        Contacto
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </div>
+</header>

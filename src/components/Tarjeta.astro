@@ -1,0 +1,37 @@
+---
+import { Image } from 'astro:assets';
+import type { ImageMetadata } from 'astro';
+import { soles } from '../data/productos.js'; // ajusta esta ruta a tu archivo de datos
+
+interface Props {
+	nombre: string;
+	descripcion: string;
+	precio?: number | string;
+	foto: ImageMetadata;
+	alt: string;
+}
+
+const { nombre, descripcion, precio, foto, alt } = Astro.props;
+---
+
+<article class="flex h-full flex-col overflow-hidden rounded-lg border border-gris-claro bg-blanco-humo shadow-sm">
+	<Image
+		src={foto}
+		alt={alt}
+		width={640}
+		class="aspect-4/3 w-full object-cover"
+	/>
+	<div class="flex flex-1 flex-col p-4">
+		<h3 class="font-titulo text-negro text-lg leading-snug uppercase tracking-wide font-bold m-0">
+			{nombre}
+		</h3>
+		<p class="mt-2 mb-4 flex-1 text-base text-gris-oscuro leading-relaxed">
+			{descripcion}
+		</p>
+		{precio !== undefined && (
+			<p class="m-0 mt-auto pt-3 border-t border-gris-claro text-xl font-bold text-rojo">
+				{typeof precio === 'number' ? soles(precio) : precio}
+			</p>
+		)}
+	</div>
+</article>
