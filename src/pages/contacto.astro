@@ -1,5 +1,26 @@
 ---
 import Layout from '../layouts/Layout.astro';
+
+// Las preguntas frecuentes. Cada una se pinta abajo con <details> y <summary>, y el navegador la
+// abre y la cierra solo al pulsar la pregunta, sin JavaScript.
+const preguntas = [
+	{
+		pregunta: '¿Cómo consulto si tienen mi talla disponible?',
+		respuesta: 'Escríbenos por WhatsApp con el modelo o foto del producto y tu talla. Te confirmamos al instante si está en tienda.',
+	},
+	{
+		pregunta: '¿Puedo separar un producto para recogerlo después?',
+		respuesta: 'Sí. Coordina por WhatsApp y pásalo a recoger en nuestra tienda de la esquina de Jr. Piura con Jr. Bolognesi, en Nueva Cajamarca.',
+	},
+	{
+		pregunta: '¿Qué medios de pago aceptan?',
+		respuesta: 'Aceptamos efectivo en tienda, Yape, Plin y transferencias bancarias.',
+	},
+	{
+		pregunta: '¿Puedo cambiar una prenda o zapatilla si no me queda?',
+		respuesta: 'Sí. Aceptamos cambios de talla dentro de los 7 días siguientes, siempre que el producto esté sin uso y con sus etiquetas.',
+	},
+];
 ---
 
 <Layout
@@ -8,20 +29,20 @@ import Layout from '../layouts/Layout.astro';
 	pagina="/contacto"
 >
 	<main class="mx-auto max-w-6xl px-4 py-10 sm:px-6 md:py-16">
-		<h1 class="font-titulo text-negro text-3xl sm:text-4xl uppercase tracking-wide font-bold mb-4 text-center">COMUNÍCATE CON NOSOTROS</h1>
-		<p class="mb-10 text-center max-w-2xl mx-auto text-base sm:text-lg text-gris-oscuro">¿Tienes alguna duda sobre nuestras zapatillas, tallas o disponibilidad de marcas? Estamos aquí para ayudarte. Contáctanos por cualquiera de nuestros canales.</p>
+		<h1 class="font-titulo text-negro dark:text-blanco-puro text-3xl sm:text-4xl uppercase tracking-wide font-bold mb-4 text-center">COMUNÍCATE CON NOSOTROS</h1>
+		<p class="mb-10 text-center max-w-2xl mx-auto text-base sm:text-lg text-gris-oscuro dark:text-gris-claro">¿Tienes alguna duda sobre nuestras zapatillas, tallas o disponibilidad de marcas? Estamos aquí para ayudarte. Contáctanos por cualquiera de nuestros canales.</p>
 
-		<hr class="border-t-2 border-gris-claro my-10" />
+		<hr class="border-t-2 border-gris-claro dark:border-gris-oscuro my-10" />
 
 		<!-- Botones y horario a un lado, mapa al otro -->
 		<section class="mb-12">
-			<h2 class="font-titulo text-negro text-2xl uppercase tracking-wide font-bold mb-6 border-b-2 border-rojo pb-2">Atención Directa y Ubicación</h2>
+			<h2 class="font-titulo text-negro dark:text-blanco-puro text-2xl uppercase tracking-wide font-bold mb-6 border-b-2 border-rojo pb-2">Atención Directa y Ubicación</h2>
 
 			<div class="grid grid-cols-1 gap-6 lg:grid-cols-2 lg:gap-10 items-stretch">
-				<div class="flex flex-col justify-between gap-6 bg-blanco-humo p-5 sm:p-6 rounded-lg border border-gris-claro shadow-sm">
+				<div class="flex flex-col justify-between gap-6 bg-blanco-humo dark:bg-texto p-5 sm:p-6 rounded-lg border border-gris-claro dark:border-gris-oscuro shadow-sm transition-colors">
 					<div>
-						<h3 class="font-titulo text-negro text-xl uppercase tracking-wide font-bold mt-0 mb-2">Atención Directa y Rápida</h3>
-						<p class="text-gris-oscuro text-base mb-5">Para consultas inmediatas, catálogos o reservas, utiliza nuestros canales directos:</p>
+						<h3 class="font-titulo text-negro dark:text-blanco-puro text-xl uppercase tracking-wide font-bold mt-0 mb-2">Atención Directa y Rápida</h3>
+						<p class="text-gris-oscuro dark:text-gris-claro text-base mb-5">Para consultas inmediatas, catálogos o reservas, utiliza nuestros canales directos:</p>
 
 						<div class="flex flex-col gap-3">
 							<a
@@ -34,7 +55,7 @@ import Layout from '../layouts/Layout.astro';
 								href="https://wa.me/51900000000"
 								target="_blank"
 								rel="noopener noreferrer"
-								class="block w-full text-center bg-negro text-blanco-puro text-base font-bold py-3 px-5 rounded no-underline transition-colors hover:bg-rojo"
+								class="block w-full text-center bg-negro text-blanco-puro text-base font-bold py-3 px-5 rounded no-underline transition-colors hover:bg-rojo dark:border dark:border-gris-oscuro"
 							>
 								Pide por WhatsApp
 							</a>
@@ -42,19 +63,19 @@ import Layout from '../layouts/Layout.astro';
 					</div>
 
 					<div class="space-y-4">
-						<p class="m-0 text-texto text-base italic bg-blanco-puro p-4 rounded border-l-4 border-rojo">
-							<strong class="not-italic text-negro">Horario de atención:</strong> Lunes a Domingo de 8:00 AM a 10:00 PM.
+						<p class="m-0 text-texto dark:text-gris-claro text-base italic bg-blanco-puro dark:bg-negro p-4 rounded border-l-4 border-rojo transition-colors">
+							<strong class="not-italic text-negro dark:text-blanco-puro">Horario de atención:</strong> Lunes a Domingo de 8:00 AM a 10:00 PM.
 						</p>
 
-						<address class="not-italic m-0 text-texto text-base leading-relaxed bg-blanco-puro p-4 rounded border border-gris-claro">
-							<strong class="font-titulo text-lg uppercase tracking-wide text-negro">MODAS TAVARA</strong><br />
+						<address class="not-italic m-0 text-texto dark:text-gris-claro text-base leading-relaxed bg-blanco-puro dark:bg-negro p-4 rounded border border-gris-claro dark:border-gris-oscuro transition-colors">
+							<strong class="font-titulo text-lg uppercase tracking-wide text-negro dark:text-blanco-puro">MODAS TAVARA</strong><br />
 							Esquina de JR. Piura con JR. Bolognesi<br />
 							Nueva Cajamarca, San Martín, Perú
 						</address>
 					</div>
 				</div>
 
-				<div class="w-full h-[320px] sm:h-[400px] lg:h-full lg:min-h-[450px] rounded-lg overflow-hidden shadow-md border-2 border-gris-claro">
+				<div class="w-full h-[320px] sm:h-[400px] lg:h-full lg:min-h-[450px] rounded-lg overflow-hidden shadow-md border-2 border-gris-claro dark:border-gris-oscuro">
 					<iframe
 						src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d248.02428140337915!2d-77.3093289686788!3d-5.941073011815168!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1ses!2spe!4v1795073495671!5m2!1ses!2spe"
 						title="Mapa de cómo llegar a Modas Tavara"
@@ -67,26 +88,26 @@ import Layout from '../layouts/Layout.astro';
 			</div>
 		</section>
 
-		<hr class="border-t-2 border-gris-claro my-10" />
+		<hr class="border-t-2 border-gris-claro dark:border-gris-oscuro my-10" />
 
 		<section class="mb-12">
-			<h2 class="font-titulo text-negro text-2xl uppercase tracking-wide font-bold mb-4 border-b-2 border-rojo pb-2">Envíanos un Mensaje</h2>
-			<p class="text-gris-oscuro text-base sm:text-lg mb-8">Si prefieres, déjanos tus datos y te responderemos lo más pronto posible:</p>
+			<h2 class="font-titulo text-negro dark:text-blanco-puro text-2xl uppercase tracking-wide font-bold mb-4 border-b-2 border-rojo pb-2">Envíanos un Mensaje</h2>
+			<p class="text-gris-oscuro dark:text-gris-claro text-base sm:text-lg mb-8">Si prefieres, déjanos tus datos y te responderemos lo más pronto posible:</p>
 			
-			<form action="#" method="POST" class="bg-blanco-humo p-5 sm:p-8 rounded-lg border border-gris-claro shadow-sm">
+			<form action="#" method="POST" class="bg-blanco-humo dark:bg-texto p-5 sm:p-8 rounded-lg border border-gris-claro dark:border-gris-oscuro shadow-sm transition-colors">
 				<div class="mb-5">
-					<label for="nombre" class="block text-base font-bold text-negro mb-2">Nombre completo:</label>
-					<input type="text" id="nombre" name="nombre" placeholder="Ej. Juan Pérez" required class="w-full p-3 text-base border border-gris-claro rounded focus:outline-none focus:border-rojo focus:ring-1 focus:ring-rojo bg-blanco-puro" />
+					<label for="nombre" class="block text-base font-bold text-negro dark:text-blanco-puro mb-2">Nombre completo:</label>
+					<input type="text" id="nombre" name="nombre" placeholder="Ej. Juan Pérez" required class="w-full p-3 text-base text-texto dark:text-blanco-puro border border-gris-claro dark:border-gris-oscuro rounded focus:outline-none focus:border-rojo focus:ring-1 focus:ring-rojo bg-blanco-puro dark:bg-negro dark:placeholder:text-gris-claro/70" />
 				</div>
 				
 				<div class="mb-5">
-					<label for="telefono" class="block text-base font-bold text-negro mb-2">Número de celular:</label>
-					<input type="tel" id="telefono" name="telefono" placeholder="Tu número" required class="w-full p-3 text-base border border-gris-claro rounded focus:outline-none focus:border-rojo focus:ring-1 focus:ring-rojo bg-blanco-puro" />
+					<label for="telefono" class="block text-base font-bold text-negro dark:text-blanco-puro mb-2">Número de celular:</label>
+					<input type="tel" id="telefono" name="telefono" placeholder="Tu número" required class="w-full p-3 text-base text-texto dark:text-blanco-puro border border-gris-claro dark:border-gris-oscuro rounded focus:outline-none focus:border-rojo focus:ring-1 focus:ring-rojo bg-blanco-puro dark:bg-negro dark:placeholder:text-gris-claro/70" />
 				</div>
 				
 				<div class="mb-5">
-					<label for="interes" class="block text-base font-bold text-negro mb-2">¿En qué estás interesado?</label>
-					<select id="interes" name="interes" class="w-full p-3 text-base border border-gris-claro rounded focus:outline-none focus:border-rojo focus:ring-1 focus:ring-rojo bg-blanco-puro cursor-pointer">
+					<label for="interes" class="block text-base font-bold text-negro dark:text-blanco-puro mb-2">¿En qué estás interesado?</label>
+					<select id="interes" name="interes" class="w-full p-3 text-base text-texto dark:text-blanco-puro border border-gris-claro dark:border-gris-oscuro rounded focus:outline-none focus:border-rojo focus:ring-1 focus:ring-rojo bg-blanco-puro dark:bg-negro cursor-pointer">
 						<option value="zapatillas">Zapatillas (Urbanas, Running, Fútbol)</option>
 						<option value="ropa">Ropa (Jeans, Polos, Casacas)</option>
 						<option value="relojes">Relojes (G-Shock, Casio)</option>
@@ -96,15 +117,27 @@ import Layout from '../layouts/Layout.astro';
 				</div>
 				
 				<div class="mb-6">
-					<label for="mensaje" class="block text-base font-bold text-negro mb-2">Mensaje:</label>
-					<textarea id="mensaje" name="mensaje" rows="4" placeholder="Escribe tu consulta aquí..." required class="w-full p-3 text-base border border-gris-claro rounded focus:outline-none focus:border-rojo focus:ring-1 focus:ring-rojo bg-blanco-puro resize-y"></textarea>
+					<label for="mensaje" class="block text-base font-bold text-negro dark:text-blanco-puro mb-2">Mensaje:</label>
+					<textarea id="mensaje" name="mensaje" rows="4" placeholder="Escribe tu consulta aquí..." required class="w-full p-3 text-base text-texto dark:text-blanco-puro border border-gris-claro dark:border-gris-oscuro rounded focus:outline-none focus:border-rojo focus:ring-1 focus:ring-rojo bg-blanco-puro dark:bg-negro dark:placeholder:text-gris-claro/70 resize-y"></textarea>
 				</div>
 				
 				<div class="flex flex-col sm:flex-row gap-3 sm:gap-4 mt-2">
 					<button type="submit" class="w-full sm:flex-1 bg-rojo text-blanco-puro text-base font-bold py-3 px-6 rounded hover:bg-rojo-oscuro transition-colors cursor-pointer border-none">Enviar Mensaje</button>
-					<button type="reset" class="w-full sm:flex-1 bg-gris-claro text-negro text-base font-bold py-3 px-6 rounded hover:bg-gris-oscuro hover:text-blanco-puro transition-colors cursor-pointer border-none">Limpiar Formulario</button>
+					<button type="reset" class="w-full sm:flex-1 bg-gris-claro text-negro text-base font-bold py-3 px-6 rounded hover:bg-gris-oscuro hover:text-blanco-puro dark:bg-gris-oscuro dark:text-blanco-puro dark:hover:bg-negro transition-colors cursor-pointer border-none">Limpiar Formulario</button>
 				</div>
 			</form>
+		</section>
+
+		<hr class="border-t-2 border-gris-claro dark:border-gris-oscuro my-10" />
+
+		<section class="mt-12 max-w-3xl space-y-4">
+			<h2 class="font-titulo text-negro dark:text-blanco-puro text-2xl uppercase tracking-wide font-bold mb-6 border-b-2 border-rojo pb-2">Preguntas frecuentes</h2>
+			{preguntas.map((p) => (
+				<details class="rounded-lg border border-gris-claro bg-blanco-humo shadow-sm open:border-rojo transition-colors dark:border-gris-oscuro dark:bg-texto dark:open:border-rojo">
+					<summary class="cursor-pointer p-5 font-bold text-negro marker:text-rojo hover:text-rojo-oscuro dark:text-blanco-puro dark:hover:text-rojo">{p.pregunta}</summary>
+					<p class="m-0 px-5 pb-5 text-base text-gris-oscuro dark:text-gris-claro">{p.respuesta}</p>
+				</details>
+			))}
 		</section>
 	</main>
 </Layout>

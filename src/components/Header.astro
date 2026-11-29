@@ -5,49 +5,107 @@
 const { pagina } = Astro.props;
 ---
 
-<header class="w-full bg-blanco-humo border-b-4 border-rojo shadow-sm">
-    <div class="mx-auto flex max-w-6xl flex-col items-center gap-3 px-4 py-4 sm:flex-row sm:items-center sm:justify-between sm:px-6">
-        <a href="/" class="font-titulo text-2xl font-bold uppercase tracking-wide text-negro no-underline">MODAS TAVARA</a>
+<header class="w-full border-b-4 border-rojo bg-blanco-humo shadow-sm dark:bg-texto">
+	<div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-x-4 px-4 py-4 sm:px-6">
+		<a href="/" class="font-titulo text-xl sm:text-2xl font-bold uppercase tracking-wide text-negro no-underline dark:text-blanco-puro">
+			MODAS TAVARA
+		</a>
 
-        <nav aria-label="Principal" class="w-full sm:w-auto">
-            <ul class="flex flex-wrap justify-center gap-x-2 gap-y-2 m-0 p-0 list-none sm:justify-end sm:gap-x-4 md:gap-x-6">
-                <li>
-                    <a
-                        href="/"
-                        aria-current={pagina === '/' ? 'page' : undefined}
-                        class="inline-block text-gris-oscuro text-sm sm:text-base font-bold px-2.5 py-1.5 sm:px-4 sm:py-2 rounded no-underline transition-colors hover:text-rojo hover:bg-gris-claro aria-[current=page]:bg-rojo aria-[current=page]:text-blanco-puro aria-[current=page]:hover:bg-rojo aria-[current=page]:hover:text-blanco-puro"
-                    >
-                        Inicio
-                    </a>
-                </li>
-                <li>
-                    <a
-                        href="/productos"
-                        aria-current={pagina === '/productos' ? 'page' : undefined}
-                        class="inline-block text-gris-oscuro text-sm sm:text-base font-bold px-2.5 py-1.5 sm:px-4 sm:py-2 rounded no-underline transition-colors hover:text-rojo hover:bg-gris-claro aria-[current=page]:bg-rojo aria-[current=page]:text-blanco-puro aria-[current=page]:hover:bg-rojo aria-[current=page]:hover:text-blanco-puro"
-                    >
-                        Productos
-                    </a>
-                </li>
-                <li>
-                    <a
-                        href="/nosotros"
-                        aria-current={pagina === '/nosotros' ? 'page' : undefined}
-                        class="inline-block text-gris-oscuro text-sm sm:text-base font-bold px-2.5 py-1.5 sm:px-4 sm:py-2 rounded no-underline transition-colors hover:text-rojo hover:bg-gris-claro aria-[current=page]:bg-rojo aria-[current=page]:text-blanco-puro aria-[current=page]:hover:bg-rojo aria-[current=page]:hover:text-blanco-puro"
-                    >
-                        Nosotros
-                    </a>
-                </li>
-                <li>
-                    <a
-                        href="/contacto"
-                        aria-current={pagina === '/contacto' ? 'page' : undefined}
-                        class="inline-block text-gris-oscuro text-sm sm:text-base font-bold px-2.5 py-1.5 sm:px-4 sm:py-2 rounded no-underline transition-colors hover:text-rojo hover:bg-gris-claro aria-[current=page]:bg-rojo aria-[current=page]:text-blanco-puro aria-[current=page]:hover:bg-rojo aria-[current=page]:hover:text-blanco-puro"
-                    >
-                        Contacto
-                    </a>
-                </li>
-            </ul>
-        </nav>
-    </div>
+		<div class="flex items-center gap-2 md:order-last">
+			<button
+				id="boton-tema"
+				type="button"
+				aria-pressed="false"
+				class="cursor-pointer rounded-full border-2 border-negro px-3 py-1.5 text-sm font-bold text-negro transition-colors hover:bg-negro hover:text-blanco-puro dark:border-blanco-humo dark:text-blanco-humo dark:hover:bg-blanco-humo dark:hover:text-negro sm:px-4 sm:py-2 sm:text-base"
+			>
+				Modo oscuro
+			</button>
+
+			<button
+				id="boton-menu"
+				type="button"
+				aria-expanded="false"
+				aria-controls="menu-principal"
+				class="rounded-full border-2 border-rojo px-4 py-1.5 text-sm font-bold text-rojo transition-colors hover:bg-rojo hover:text-blanco-puro sm:px-5 sm:py-2 sm:text-base md:hidden"
+			>
+				Menú
+			</button>
+		</div>
+
+		<nav aria-label="Principal" class="w-full md:w-auto">
+			<ul id="menu-principal" class="hidden m-0 list-none space-y-1 px-0 pb-0 pt-3 md:flex md:gap-4 md:space-y-0 md:pt-0">
+				<li>
+					<a
+						href="/"
+						aria-current={pagina === '/' ? 'page' : undefined}
+						class="block rounded px-3 py-3 text-base font-bold text-gris-oscuro no-underline transition-colors hover:bg-gris-claro hover:text-rojo dark:text-blanco-humo dark:hover:bg-gris-oscuro dark:hover:text-blanco-puro aria-[current=page]:bg-rojo aria-[current=page]:text-blanco-puro aria-[current=page]:hover:bg-rojo aria-[current=page]:hover:text-blanco-puro md:px-4 md:py-2"
+					>
+						Inicio
+					</a>
+				</li>
+				<li>
+					<a
+						href="/productos"
+						aria-current={pagina === '/productos' ? 'page' : undefined}
+						class="block rounded px-3 py-3 text-base font-bold text-gris-oscuro no-underline transition-colors hover:bg-gris-claro hover:text-rojo dark:text-blanco-humo dark:hover:bg-gris-oscuro dark:hover:text-blanco-puro aria-[current=page]:bg-rojo aria-[current=page]:text-blanco-puro aria-[current=page]:hover:bg-rojo aria-[current=page]:hover:text-blanco-puro md:px-4 md:py-2"
+					>
+						Productos
+					</a>
+				</li>
+				<li>
+					<a
+						href="/nosotros"
+						aria-current={pagina === '/nosotros' ? 'page' : undefined}
+						class="block rounded px-3 py-3 text-base font-bold text-gris-oscuro no-underline transition-colors hover:bg-gris-claro hover:text-rojo dark:text-blanco-humo dark:hover:bg-gris-oscuro dark:hover:text-blanco-puro aria-[current=page]:bg-rojo aria-[current=page]:text-blanco-puro aria-[current=page]:hover:bg-rojo aria-[current=page]:hover:text-blanco-puro md:px-4 md:py-2"
+					>
+						Nosotros
+					</a>
+				</li>
+				<li>
+					<a
+						href="/contacto"
+						aria-current={pagina === '/contacto' ? 'page' : undefined}
+						class="block rounded px-3 py-3 text-base font-bold text-gris-oscuro no-underline transition-colors hover:bg-gris-claro hover:text-rojo dark:text-blanco-humo dark:hover:bg-gris-oscuro dark:hover:text-blanco-puro aria-[current=page]:bg-rojo aria-[current=page]:text-blanco-puro aria-[current=page]:hover:bg-rojo aria-[current=page]:hover:text-blanco-puro md:px-4 md:py-2"
+					>
+						Contacto
+					</a>
+				</li>
+			</ul>
+		</nav>
+	</div>
 </header>
+
+<script>
+	// Menú móvil
+	const boton = document.getElementById('boton-menu');
+	const menu = document.getElementById('menu-principal');
+
+	boton?.addEventListener('click', () => {
+		const abierto = boton.getAttribute('aria-expanded') === 'true';
+		boton.setAttribute('aria-expanded', abierto ? 'false' : 'true');
+		menu?.classList.toggle('hidden');
+	});
+
+	document.addEventListener('keydown', (evento) => {
+		if (evento.key === 'Escape' && boton?.getAttribute('aria-expanded') === 'true') {
+			boton.setAttribute('aria-expanded', 'false');
+			menu?.classList.add('hidden');
+			boton.focus();
+		}
+	});
+
+	// Modo oscuro persistente con localStorage
+	const botonTema = document.getElementById('boton-tema');
+
+	if (botonTema) {
+		if (document.documentElement.classList.contains('dark')) {
+			botonTema.setAttribute('aria-pressed', 'true');
+		}
+
+		botonTema.addEventListener('click', () => {
+			const oscuro = document.documentElement.classList.toggle('dark');
+			botonTema.setAttribute('aria-pressed', oscuro ? 'true' : 'false');
+			localStorage.setItem('tema', oscuro ? 'oscuro' : 'claro');
+		});
+	}
+</script>

@@ -1,7 +1,7 @@
 ---
 import { Image } from 'astro:assets';
 import type { ImageMetadata } from 'astro';
-import { soles } from '../data/productos.js'; // ajusta esta ruta a tu archivo de datos
+import { soles } from '../data/productos.js';
 
 interface Props {
 	nombre: string;
@@ -14,7 +14,7 @@ interface Props {
 const { nombre, descripcion, precio, foto, alt } = Astro.props;
 ---
 
-<article class="flex h-full flex-col overflow-hidden rounded-lg border border-gris-claro bg-blanco-humo shadow-sm">
+<article class="flex h-full flex-col overflow-hidden rounded-lg border border-gris-claro bg-blanco-humo shadow-sm transition-colors dark:border-gris-oscuro dark:bg-texto">
 	<Image
 		src={foto}
 		alt={alt}
@@ -22,14 +22,14 @@ const { nombre, descripcion, precio, foto, alt } = Astro.props;
 		class="aspect-4/3 w-full object-cover"
 	/>
 	<div class="flex flex-1 flex-col p-4">
-		<h3 class="font-titulo text-negro text-lg leading-snug uppercase tracking-wide font-bold m-0">
+		<h3 class="font-titulo text-negro dark:text-blanco-puro text-lg leading-snug uppercase tracking-wide font-bold m-0">
 			{nombre}
 		</h3>
-		<p class="mt-2 mb-4 flex-1 text-base text-gris-oscuro leading-relaxed">
+		<p class="mt-2 mb-4 flex-1 text-base text-gris-oscuro dark:text-gris-claro leading-relaxed">
 			{descripcion}
 		</p>
 		{precio !== undefined && (
-			<p class="m-0 mt-auto pt-3 border-t border-gris-claro text-xl font-bold text-rojo">
+			<p class="m-0 mt-auto pt-3 border-t border-gris-claro dark:border-gris-oscuro text-xl font-bold text-rojo">
 				{typeof precio === 'number' ? soles(precio) : precio}
 			</p>
 		)}

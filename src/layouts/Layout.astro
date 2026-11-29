@@ -10,7 +10,6 @@ import '@fontsource/inter/400.css';
 import '@fontsource/inter/600.css';
 import '../styles/global.css';
 
-
 const { title, description, pagina } = Astro.props;
 ---
 
@@ -23,8 +22,13 @@ const { title, description, pagina } = Astro.props;
 		<meta name="description" content={description} />
 		<meta name="generator" content={Astro.generator} />
 		<title>{title}</title>
+		<script is:inline>
+			if (localStorage.getItem('tema') === 'oscuro') {
+				document.documentElement.classList.add('dark');
+			}
+		</script>
 	</head>
-	<body class="bg-blanco-puro text-texto font-texto text-lg leading-relaxed antialiased m-0 overflow-x-clip">
+	<body id="top" class="bg-blanco-puro text-texto dark:bg-negro dark:text-blanco-humo font-texto text-lg leading-relaxed antialiased m-0 overflow-x-clip transition-colors">
 		<Header pagina={pagina} />
 		<slot />
 		<Footer />

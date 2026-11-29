@@ -5,6 +5,7 @@
 
 /* Tu configuración de Tailwind y variables */
 @import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
 
 @theme {
     /* Los colores principales de la tienda */
@@ -14,10 +15,10 @@
 
     /* Tonos de apoyo para el texto, fondos secundarios y estados hover */
     --color-blanco-puro: #ffffff;
-    --color-texto: #222222; /* 🔥 ¡AQUÍ ESTÁ LA VARIABLE QUE FALTABA! */
-    --color-gris-oscuro: #333333; 
-    --color-rojo-oscuro: #990000; 
-    --color-gris-claro: #e5e5e5; 
+    --color-texto: #222222;
+    --color-gris-oscuro: #333333;
+    --color-rojo-oscuro: #990000;
+    --color-gris-claro: #e5e5e5;
 
     /* Las fuentes, cargadas correctamente */
     --font-titulo: "Fraunces", Georgia, serif;
