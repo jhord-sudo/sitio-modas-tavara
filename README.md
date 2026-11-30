@@ -7,7 +7,6 @@ Proyecto desarrollado en el curso **Diseño Web** del IESTP John A. Mackay (Rioj
 ## Sitio publicado
 
 https://jhord-sudo.github.io/sitio-modas-tavara/
-
 ## Comandos
 
 Se escriben en la terminal de VS Code, dentro de la carpeta del proyecto.
