@@ -90,41 +90,32 @@ const preguntas = [
 
 		<hr class="border-t-2 border-gris-claro dark:border-gris-oscuro my-10" />
 
-		<section class="mb-12">
-			<h2 class="font-titulo text-negro dark:text-blanco-puro text-2xl uppercase tracking-wide font-bold mb-4 border-b-2 border-rojo pb-2">Envíanos un Mensaje</h2>
-			<p class="text-gris-oscuro dark:text-gris-claro text-base sm:text-lg mb-8">Si prefieres, déjanos tus datos y te responderemos lo más pronto posible:</p>
-			
-			<form action="#" method="POST" class="bg-blanco-humo dark:bg-texto p-5 sm:p-8 rounded-lg border border-gris-claro dark:border-gris-oscuro shadow-sm transition-colors">
-				<div class="mb-5">
-					<label for="nombre" class="block text-base font-bold text-negro dark:text-blanco-puro mb-2">Nombre completo:</label>
-					<input type="text" id="nombre" name="nombre" placeholder="Ej. Juan Pérez" required class="w-full p-3 text-base text-texto dark:text-blanco-puro border border-gris-claro dark:border-gris-oscuro rounded focus:outline-none focus:border-rojo focus:ring-1 focus:ring-rojo bg-blanco-puro dark:bg-negro dark:placeholder:text-gris-claro/70" />
+		<section class="mt-16 max-w-3xl space-y-4 rounded-3xl bg-blanco-humo dark:bg-texto p-6 shadow-lg border border-gris-claro dark:border-gris-oscuro sm:p-8 transition-colors">
+			<h2 class="font-titulo text-negro dark:text-blanco-puro text-2xl sm:text-3xl font-bold uppercase tracking-wide">Arma tu mensaje</h2>
+			<p class="text-gris-oscuro dark:text-gris-claro m-0">Llena tus datos y te abrimos WhatsApp con el mensaje escrito. Solo te queda pulsar Enviar.</p>
+			<form class="grid gap-5 sm:grid-cols-2">
+				<div class="flex flex-col gap-2">
+					<label for="nombre" class="font-semibold text-negro dark:text-blanco-puro">Tu nombre</label>
+					<input id="nombre" name="nombre" type="text" autocomplete="name" required class="rounded-xl border-2 border-gris-claro dark:border-gris-oscuro bg-blanco-puro dark:bg-negro text-texto dark:text-blanco-puro px-4 py-3 focus:border-rojo focus:outline-2 focus:outline-offset-2 focus:outline-rojo" />
 				</div>
-				
-				<div class="mb-5">
-					<label for="telefono" class="block text-base font-bold text-negro dark:text-blanco-puro mb-2">Número de celular:</label>
-					<input type="tel" id="telefono" name="telefono" placeholder="Tu número" required class="w-full p-3 text-base text-texto dark:text-blanco-puro border border-gris-claro dark:border-gris-oscuro rounded focus:outline-none focus:border-rojo focus:ring-1 focus:ring-rojo bg-blanco-puro dark:bg-negro dark:placeholder:text-gris-claro/70" />
-				</div>
-				
-				<div class="mb-5">
-					<label for="interes" class="block text-base font-bold text-negro dark:text-blanco-puro mb-2">¿En qué estás interesado?</label>
-					<select id="interes" name="interes" class="w-full p-3 text-base text-texto dark:text-blanco-puro border border-gris-claro dark:border-gris-oscuro rounded focus:outline-none focus:border-rojo focus:ring-1 focus:ring-rojo bg-blanco-puro dark:bg-negro cursor-pointer">
-						<option value="zapatillas">Zapatillas (Urbanas, Running, Fútbol)</option>
-						<option value="ropa">Ropa (Jeans, Polos, Casacas)</option>
-						<option value="relojes">Relojes (G-Shock, Casio)</option>
-						<option value="lentes">Lentes (Ray-Ban, Oakley)</option>
-						<option value="otro">Otras consultas</option>
+				<div class="flex flex-col gap-2">
+					<label for="motivo" class="font-semibold text-negro dark:text-blanco-puro">Qué necesitas</label>
+					<select id="motivo" name="motivo" required class="rounded-xl border-2 border-gris-claro dark:border-gris-oscuro bg-blanco-puro dark:bg-negro text-texto dark:text-blanco-puro px-4 py-3 focus:border-rojo focus:outline-2 focus:outline-offset-2 focus:outline-rojo">
+						<option value="">Elige una opción</option>
+						<option value="Quiero consultar talla y stock">Consultar talla y stock</option>
+						<option value="Quiero separar para recoger en tienda">Separar para recoger en tienda</option>
+						<option value="Quiero consultar precio y envío">Consultar precio y envío</option>
 					</select>
 				</div>
-				
-				<div class="mb-6">
-					<label for="mensaje" class="block text-base font-bold text-negro dark:text-blanco-puro mb-2">Mensaje:</label>
-					<textarea id="mensaje" name="mensaje" rows="4" placeholder="Escribe tu consulta aquí..." required class="w-full p-3 text-base text-texto dark:text-blanco-puro border border-gris-claro dark:border-gris-oscuro rounded focus:outline-none focus:border-rojo focus:ring-1 focus:ring-rojo bg-blanco-puro dark:bg-negro dark:placeholder:text-gris-claro/70 resize-y"></textarea>
+				<div class="flex flex-col gap-2">
+					<label for="hora" class="font-semibold text-negro dark:text-blanco-puro">A qué hora pasas o consultas</label>
+					<input id="hora" name="hora" type="time" required class="rounded-xl border-2 border-gris-claro dark:border-gris-oscuro bg-blanco-puro dark:bg-negro text-texto dark:text-blanco-puro px-4 py-3 focus:border-rojo focus:outline-2 focus:outline-offset-2 focus:outline-rojo" />
 				</div>
-				
-				<div class="flex flex-col sm:flex-row gap-3 sm:gap-4 mt-2">
-					<button type="submit" class="w-full sm:flex-1 bg-rojo text-blanco-puro text-base font-bold py-3 px-6 rounded hover:bg-rojo-oscuro transition-colors cursor-pointer border-none">Enviar Mensaje</button>
-					<button type="reset" class="w-full sm:flex-1 bg-gris-claro text-negro text-base font-bold py-3 px-6 rounded hover:bg-gris-oscuro hover:text-blanco-puro dark:bg-gris-oscuro dark:text-blanco-puro dark:hover:bg-negro transition-colors cursor-pointer border-none">Limpiar Formulario</button>
+				<div class="flex flex-col gap-2 sm:col-span-2">
+					<label for="mensaje" class="font-semibold text-negro dark:text-blanco-puro">Modelo, talla o detalle de tu consulta</label>
+					<textarea id="mensaje" name="mensaje" rows="4" required placeholder="Por ejemplo, zapatillas urbanas talla 41 o reloj Casio negro" class="rounded-xl border-2 border-gris-claro dark:border-gris-oscuro bg-blanco-puro dark:bg-negro text-texto dark:text-blanco-puro px-4 py-3 focus:border-rojo focus:outline-2 focus:outline-offset-2 focus:outline-rojo"></textarea>
 				</div>
+				<button type="submit" class="justify-self-start rounded-full bg-rojo px-6 py-3 font-semibold text-blanco-puro hover:bg-rojo-oscuro focus:outline-2 focus:outline-offset-2 focus:outline-rojo cursor-pointer border-none transition-colors">Enviar por WhatsApp</button>
 			</form>
 		</section>
 
@@ -141,3 +132,28 @@ const preguntas = [
 		</section>
 	</main>
 </Layout>
+
+<script>
+	// El formulario de «Arma tu mensaje». En esta página hay uno solo, así que basta con buscar <form>.
+	const formulario = document.querySelector('form');
+
+	// Al pulsar «Enviar por WhatsApp», el navegador revisa primero los campos con required. Si
+	// alguno está vacío, lo marca y no sigue. Si todo está lleno, avisa con el evento submit.
+	formulario?.addEventListener('submit', (evento) => {
+		// Sin esta línea, el navegador mandaría el formulario y volvería a cargar la página.
+		evento.preventDefault();
+
+		// Lo que escribió la persona, buscado por el name de cada campo.
+		const datos = new FormData(formulario);
+		const texto = [
+			`Hola, MODAS TAVARA. Soy ${datos.get('nombre')}.`,
+			`${datos.get('motivo')} a las ${datos.get('hora')}.`,
+			datos.get('mensaje'),
+		].join('\n');
+
+		// encodeURIComponent cambia los espacios, las tildes, los saltos de línea, el & y el # por
+		// códigos que viajan seguros dentro de un enlace. Sin él, el mensaje llega cortado.
+		const enlace = `https://wa.me/51900000000?text=${encodeURIComponent(texto)}`;
+		window.open(enlace, '_blank');
+	});
+</script>
