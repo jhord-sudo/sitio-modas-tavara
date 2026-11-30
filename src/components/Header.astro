@@ -3,11 +3,16 @@
 // está viendo, y marca ese enlace del menú con aria-current="page". Las clases
 // aria-[current=page]:* aplican el fondo rojo y texto blanco solo al enlace activo.
 const { pagina } = Astro.props;
+
+// La base del sitio, la carpeta donde GitHub Pages lo publica (/sitio-modas-tavara). Sale de «base» en
+// astro.config.mjs. El .replace quita la barra del final si la tiene, así cada enlace se escribe
+// igual: la base y luego la ruta que empieza con /.
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 ---
 
 <header class="w-full border-b-4 border-rojo bg-blanco-humo shadow-sm dark:bg-texto">
 	<div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-x-4 px-4 py-4 sm:px-6">
-		<a href="/" class="font-titulo text-xl sm:text-2xl font-bold uppercase tracking-wide text-negro no-underline dark:text-blanco-puro">
+		<a href={`${base}/`} class="font-titulo text-xl sm:text-2xl font-bold uppercase tracking-wide text-negro no-underline dark:text-blanco-puro">
 			MODAS TAVARA
 		</a>
 
@@ -36,7 +41,7 @@ const { pagina } = Astro.props;
 			<ul id="menu-principal" class="hidden m-0 list-none space-y-1 px-0 pb-0 pt-3 md:flex md:gap-4 md:space-y-0 md:pt-0">
 				<li>
 					<a
-						href="/"
+						href={`${base}/`}
 						aria-current={pagina === '/' ? 'page' : undefined}
 						class="block rounded px-3 py-3 text-base font-bold text-gris-oscuro no-underline transition-colors hover:bg-gris-claro hover:text-rojo dark:text-blanco-humo dark:hover:bg-gris-oscuro dark:hover:text-blanco-puro aria-[current=page]:bg-rojo aria-[current=page]:text-blanco-puro aria-[current=page]:hover:bg-rojo aria-[current=page]:hover:text-blanco-puro md:px-4 md:py-2"
 					>
@@ -45,7 +50,7 @@ const { pagina } = Astro.props;
 				</li>
 				<li>
 					<a
-						href="/productos"
+						href={`${base}/productos`}
 						aria-current={pagina === '/productos' ? 'page' : undefined}
 						class="block rounded px-3 py-3 text-base font-bold text-gris-oscuro no-underline transition-colors hover:bg-gris-claro hover:text-rojo dark:text-blanco-humo dark:hover:bg-gris-oscuro dark:hover:text-blanco-puro aria-[current=page]:bg-rojo aria-[current=page]:text-blanco-puro aria-[current=page]:hover:bg-rojo aria-[current=page]:hover:text-blanco-puro md:px-4 md:py-2"
 					>
@@ -54,7 +59,7 @@ const { pagina } = Astro.props;
 				</li>
 				<li>
 					<a
-						href="/nosotros"
+						href={`${base}/nosotros`}
 						aria-current={pagina === '/nosotros' ? 'page' : undefined}
 						class="block rounded px-3 py-3 text-base font-bold text-gris-oscuro no-underline transition-colors hover:bg-gris-claro hover:text-rojo dark:text-blanco-humo dark:hover:bg-gris-oscuro dark:hover:text-blanco-puro aria-[current=page]:bg-rojo aria-[current=page]:text-blanco-puro aria-[current=page]:hover:bg-rojo aria-[current=page]:hover:text-blanco-puro md:px-4 md:py-2"
 					>
@@ -63,7 +68,7 @@ const { pagina } = Astro.props;
 				</li>
 				<li>
 					<a
-						href="/contacto"
+						href={`${base}/contacto`}
 						aria-current={pagina === '/contacto' ? 'page' : undefined}
 						class="block rounded px-3 py-3 text-base font-bold text-gris-oscuro no-underline transition-colors hover:bg-gris-claro hover:text-rojo dark:text-blanco-humo dark:hover:bg-gris-oscuro dark:hover:text-blanco-puro aria-[current=page]:bg-rojo aria-[current=page]:text-blanco-puro aria-[current=page]:hover:bg-rojo aria-[current=page]:hover:text-blanco-puro md:px-4 md:py-2"
 					>

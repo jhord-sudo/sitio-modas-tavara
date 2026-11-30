@@ -14,22 +14,23 @@ import fotoMD from '../assets/DN.jpg';
 import fotoAB from '../assets/AB.jpg';
 import fotoPG from '../assets/PG.jpg';
 import fotoVN from '../assets/VN.jpg';
-import fotoMS from '../assets/MS.jpg';
+import fotoMS from '../assets/MS.JPG';
 import fotoPA from '../assets/PA.jpg';
 import fotoFU from '../assets/FU.jpg';
 import fotoF9 from '../assets/F9.jpg';
-import fotoA1 from '../assets/A1.jpg';
-import fotoDW from '../assets/DW.jpg';
-import fotoGW from '../assets/GW.jpg';
+import fotoA1 from '../assets/A1.JPG';
+import fotoDW from '../assets/DW.JPG';
+import fotoGW from '../assets/GW.JPG';
 import fotoMB from '../assets/MB.jpg';
 import fotoGC from '../assets/GC.jpg';
 import fotoLP from '../assets/LP.jpg';
 import fotoNT from '../assets/NT.jpg';
-import fotoCP from '../assets/CP.jpg';
-import fotoAV from '../assets/AV.jpg';
-import fotoWF from '../assets/WF.jpg';
+import fotoCP from '../assets/CP.JPG';
+import fotoAV from '../assets/AV.JPG';
+import fotoWF from '../assets/WF.JPG';
 import fotoHB from '../assets/HB.jpg';
-import fotoRV from '../assets/RV.jpg';
+import fotoRV from '../assets/RV.JPG';
+
 // Una función recibe un dato y devuelve otro. Esta recibe un precio, como 5, y devuelve cómo se
 // escribe en soles, «S/ 5.00». toFixed(2) escribe el número con dos decimales.
 export function soles(precio) {
@@ -250,6 +251,7 @@ export const categorias = [
 		],
 	},
 ];
+
 // Las 3 tarjetas principales que se muestran en la página de inicio.
 export const ofrecemos = [
 	{
